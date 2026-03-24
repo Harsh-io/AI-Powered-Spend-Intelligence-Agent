@@ -195,12 +195,21 @@ class SpendAnalyzer:
             'overpriced_vendor_count': len(self.overpriced_vendors),
         }
 
-        # savings breakdown
+        # savings breakdown with detailed math for transparency
         savings = {
             'from_duplicates': duplicate_loss,  # 100% recoverable
             'from_anomalies': recoverable_anomaly,  # partial
             'total_opportunity': total_savings,
+            # show the math breakdown
+            'calculation': {
+                'duplicate_formula': f"{len(self.duplicates)} duplicates × avg ₹{duplicate_loss/max(len(self.duplicates),1):,.0f} = ₹{duplicate_loss:,.0f}",
+                'anomaly_formula': f"₹{anomaly_loss:,.0f} flagged × 30% recovery = ₹{recoverable_anomaly:,.0f}",
+                'total_formula': f"₹{duplicate_loss:,.0f} + ₹{recoverable_anomaly:,.0f} = ₹{total_savings:,.0f}"
+            }
         }
+
+        # generate approval workflow actions
+        action_items = self._generate_action_items()
 
         return {
             'summary': summary,
@@ -211,7 +220,72 @@ class SpendAnalyzer:
             'overpriced_vendors': self.overpriced_vendors,
             'vendor_stats': self.vendor_stats,
             'recommendations': self.recommendations,
+            'action_items': action_items,
         }
+
+    def _generate_action_items(self):
+        """
+        Generate specific action items for enterprise approval workflows.
+        Each action has owner, priority, and estimated impact.
+        """
+        actions = []
+
+        # Duplicate recovery actions
+        if len(self.duplicates) > 0:
+            dup_amount = self.duplicates['amount'].sum()
+            for _, row in self.duplicates.head(10).iterrows():  # top 10 for action
+                actions.append({
+                    'action_id': f"DUP-{row['invoice_id']}",
+                    'type': 'Payment Recovery',
+                    'description': f"Recover duplicate payment to {row['vendor']}",
+                    'vendor': row['vendor'],
+                    'amount': row['amount'],
+                    'invoice_id': row['invoice_id'],
+                    'status': 'Pending Review',
+                    'assigned_to': 'Accounts Payable',
+                    'approval_required': 'Finance Manager' if row['amount'] > 50000 else 'AP Supervisor',
+                    'priority': 'High',
+                    'sla_days': 7
+                })
+
+        # Anomaly investigation actions
+        if len(self.anomalies) > 0:
+            for _, row in self.anomalies.head(5).iterrows():  # top 5 anomalies
+                actions.append({
+                    'action_id': f"ANO-{row['invoice_id']}",
+                    'type': 'Spend Investigation',
+                    'description': f"Investigate unusual spend with {row['vendor']}",
+                    'vendor': row['vendor'],
+                    'amount': row['amount'],
+                    'invoice_id': row['invoice_id'],
+                    'deviation_score': round(row['zscore'], 2),
+                    'status': 'Pending Investigation',
+                    'assigned_to': 'Procurement',
+                    'approval_required': 'Category Manager',
+                    'priority': 'Medium',
+                    'sla_days': 14
+                })
+
+        # Vendor renegotiation actions
+        if len(self.overpriced_vendors) > 0:
+            for _, row in self.overpriced_vendors.iterrows():
+                potential_savings = row['total_spend'] * 0.15  # assume 15% negotiable
+                actions.append({
+                    'action_id': f"VEN-{row['vendor'][:8].upper().replace(' ','')}",
+                    'type': 'Contract Renegotiation',
+                    'description': f"Renegotiate contract with {row['vendor']}",
+                    'vendor': row['vendor'],
+                    'current_spend': row['total_spend'],
+                    'potential_savings': potential_savings,
+                    'price_premium': f"{row['price_diff_pct']*100:.1f}%",
+                    'status': 'Pending Approval',
+                    'assigned_to': 'Strategic Sourcing',
+                    'approval_required': 'Procurement Director',
+                    'priority': 'Medium',
+                    'sla_days': 30
+                })
+
+        return actions
 
 
 def run_analysis(df):

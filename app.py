@@ -231,6 +231,71 @@ def main():
 
     st.success(f"**Estimated Savings Opportunity: {format_inr_full(results['savings']['total_opportunity'])}**")
 
+    # Show the math breakdown
+    with st.expander("📐 See Calculation Breakdown", expanded=False):
+        calc = results['savings']['calculation']
+        st.markdown("**How we calculated savings:**")
+        st.code(f"""
+1. DUPLICATE RECOVERY (100% recoverable)
+   {calc['duplicate_formula']}
+
+2. ANOMALY RECOVERY (30% estimated recoverable)
+   {calc['anomaly_formula']}
+
+3. TOTAL SAVINGS OPPORTUNITY
+   {calc['total_formula']}
+        """)
+        st.caption("Note: Anomaly recovery rate of 30% is conservative estimate based on industry benchmarks")
+
+    st.markdown("---")
+
+    # === ACTION ITEMS (Enterprise Workflow) ===
+    st.header("📋 Action Items for Approval")
+
+    if results['action_items']:
+        # Group by type
+        action_df = pd.DataFrame(results['action_items'])
+
+        # Summary counts
+        act_col1, act_col2, act_col3 = st.columns(3)
+        with act_col1:
+            payment_actions = len([a for a in results['action_items'] if a['type'] == 'Payment Recovery'])
+            st.metric("Payment Recovery", payment_actions, help="Duplicate payments to recover")
+        with act_col2:
+            invest_actions = len([a for a in results['action_items'] if a['type'] == 'Spend Investigation'])
+            st.metric("Investigations", invest_actions, help="Anomalies to investigate")
+        with act_col3:
+            vendor_actions = len([a for a in results['action_items'] if a['type'] == 'Contract Renegotiation'])
+            st.metric("Renegotiations", vendor_actions, help="Vendor contracts to review")
+
+        # Action items table
+        st.markdown("### Pending Actions")
+
+        for action in results['action_items'][:15]:  # show top 15
+            with st.container():
+                col_a, col_b, col_c = st.columns([3, 2, 1])
+
+                with col_a:
+                    st.markdown(f"**{action['action_id']}**: {action['description']}")
+                    if 'amount' in action:
+                        st.caption(f"Amount: {format_inr_full(action['amount'])}")
+                    elif 'potential_savings' in action:
+                        st.caption(f"Potential savings: {format_inr_full(action['potential_savings'])}")
+
+                with col_b:
+                    st.markdown(f"**Assigned:** {action['assigned_to']}")
+                    st.caption(f"Approver: {action['approval_required']}")
+
+                with col_c:
+                    if action['priority'] == 'High':
+                        st.error(f"⚡ {action['sla_days']}d SLA")
+                    else:
+                        st.warning(f"📅 {action['sla_days']}d SLA")
+
+                st.markdown("---")
+    else:
+        st.info("No action items generated - data looks clean!")
+
     st.markdown("---")
 
     # === RECOMMENDATIONS ===
