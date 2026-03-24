@@ -1,0 +1,2506 @@
+invoice_id,vendor,category,amount,date
+INV00001,PwC Advisory,Consulting,134000,2024-04-30
+INV00002,CorporateTravel India,Travel,21500,2023-04-18
+INV00003,MaintenancePlus,Maintenance,24500,2023-11-09
+INV00004,BusinessJet Bookings,Travel,90500,2024-03-08
+INV00005,CloudServices Ltd,Software,62000,2024-07-14
+INV00006,SwiftMove Logistics,Logistics,32500,2024-06-18
+INV00007,BuildCare Solutions,Maintenance,17500,2023-01-25
+INV00008,PaperPlus Co,Office Supplies,14000,2023-04-24
+INV00009,BusinessJet Bookings,Travel,36000,2024-12-13
+INV00010,StationeryWorld,Office Supplies,11500,2024-01-13
+INV00011,StationeryWorld,Office Supplies,10500,2024-01-06
+INV00012,FastFreight Services,Logistics,27000,2024-12-09
+INV00013,AdWorld Media,Marketing,65500,2023-04-10
+INV00014,TransCargo Ltd,Logistics,44000,2023-01-24
+INV00015,TeleConnect Ltd,Utilities,29000,2023-08-03
+INV00016,PowerGrid Services,Utilities,30000,2024-10-22
+INV00017,QuickPrint Solutions,Printing,15000,2024-08-19
+INV00018,PremiumTech Solutions,IT Equipment,192000,2024-12-20
+INV00019,LogiTrans Pvt,Logistics,29500,2023-04-04
+INV00020,BizAdvisors LLP,Consulting,50000,2023-05-15
+INV00021,OfficeMax India,Office Supplies,33500,2023-04-10
+INV00022,PaperPlus Co,Office Supplies,15500,2024-03-22
+INV00023,SwiftMove Logistics,Logistics,25500,2024-06-26
+INV00024,GreenClean Services,Maintenance,18000,2023-08-23
+INV00025,CompuWorld India,IT Equipment,142000,2024-08-16
+INV00026,CloudServices Ltd,Software,64000,2023-12-15
+INV00027,BusinessJet Bookings,Travel,24500,2023-12-28
+INV00028,FacilityPro,Maintenance,28000,2024-08-27
+INV00029,FixIt Services,Maintenance,5000,2024-07-22
+INV00030,PaperPlus Co,Office Supplies,11000,2023-03-23
+INV00031,FastFreight Services,Logistics,45000,2024-11-13
+INV00032,ByteForce Tech,IT Equipment,74000,2024-05-02
+INV00033,LogiTrans Pvt,Logistics,17000,2023-01-12
+INV00034,BuildCare Solutions,Maintenance,13500,2023-07-20
+INV00035,DocuCenter,Printing,7500,2024-08-21
+INV00036,FixIt Services,Maintenance,40500,2023-02-08
+INV00037,SupplyChain Depot,Office Supplies,13500,2023-05-23
+INV00038,FacilityPro,Maintenance,19000,2024-04-24
+INV00039,OfficeMax India,Office Supplies,8000,2024-03-08
+INV00040,DeskEssentials,Office Supplies,30500,2023-10-25
+INV00041,SwiftMove Logistics,Logistics,62000,2024-11-19
+INV00042,FixIt Services,Maintenance,19500,2024-03-27
+INV00043,CodeCraft Software,Software,112000,2023-10-26
+INV00044,LogiTrans Pvt,Logistics,49500,2024-11-21
+INV00045,SwiftMove Logistics,Logistics,14500,2023-05-19
+INV00046,DocuCenter,Printing,8500,2024-08-20
+INV00047,AquaSupply Corp,Utilities,20500,2023-11-14
+INV00048,DeskEssentials,Office Supplies,14000,2024-06-28
+INV00049,BuildCare Solutions,Maintenance,33500,2023-11-01
+INV00050,TeleConnect Ltd,Utilities,30500,2024-03-27
+INV00051,DocuCenter,Printing,6000,2024-12-13
+INV00052,Deloitte India,Consulting,53000,2023-06-25
+INV00053,GraphicsPro India,Printing,10500,2024-07-17
+INV00054,QuickPrint Solutions,Printing,22500,2023-12-29
+INV00055,CreativeEdge Studios,Marketing,225500,2024-12-13
+INV00056,FacilityPro,Maintenance,15000,2023-06-09
+INV00057,DeskEssentials,Office Supplies,12500,2024-11-22
+INV00058,SecureIT Solutions,IT Equipment,69500,2024-05-10
+INV00059,InfraTech Ltd,IT Equipment,50000,2023-10-23
+INV00060,CreativeEdge Studios,Marketing,159500,2023-06-30
+INV00061,TransCargo Ltd,Logistics,15500,2024-09-20
+INV00062,SwiftMove Logistics,Logistics,41500,2023-10-06
+INV00063,SupplyChain Depot,Office Supplies,25000,2024-07-01
+INV00064,PaperPlus Co,Office Supplies,8000,2024-08-12
+INV00065,SupplyChain Depot,Office Supplies,3500,2024-10-25
+INV00066,FacilityPro,Maintenance,11000,2024-06-14
+INV00067,TransCargo Ltd,Logistics,41000,2023-10-16
+INV00068,DigitalEdge Systems,IT Equipment,56500,2023-05-24
+INV00069,GraphicsPro India,Printing,6000,2024-04-04
+INV00070,SupplyChain Depot,Office Supplies,28000,2024-09-02
+INV00071,CargoLink India,Logistics,30000,2023-12-22
+INV00072,StationeryWorld,Office Supplies,22500,2023-06-30
+INV00073,GraphicsPro India,Printing,18000,2023-04-13
+INV00074,LicenseHub,Software,75500,2024-01-05
+INV00075,GraphicsPro India,Printing,7000,2023-12-07
+INV00076,SwiftMove Logistics,Logistics,21000,2024-09-25
+INV00077,SupplyChain Depot,Office Supplies,17000,2024-10-16
+INV00078,PaperPlus Co,Office Supplies,4500,2024-04-26
+INV00079,LogiTrans Pvt,Logistics,15000,2023-12-13
+INV00080,ByteForce Tech,IT Equipment,67000,2023-11-10
+INV00081,TechSupplies Co,IT Equipment,49000,2023-10-14
+INV00082,SupplyChain Depot,Office Supplies,11000,2024-05-31
+INV00083,BusinessJet Bookings,Travel,13500,2023-04-21
+INV00084,SupplyChain Depot,Office Supplies,13500,2023-12-28
+INV00085,CargoLink India,Logistics,65500,2023-10-24
+INV00086,BrandBoost Agency,Marketing,154000,2023-06-23
+INV00087,FastFreight Services,Logistics,37500,2024-01-08
+INV00088,TripEase Services,Travel,39500,2023-11-23
+INV00089,DigitalEdge Systems,IT Equipment,111500,2024-01-30
+INV00090,StationeryWorld,Office Supplies,14000,2024-04-11
+INV00091,CloudServices Ltd,Software,48500,2024-08-05
+INV00092,ByteForce Tech,IT Equipment,101500,2023-10-11
+INV00093,AdWorld Media,Marketing,91000,2024-03-13
+INV00094,LuxuryTravel Corp,Travel,117000,2024-05-16
+INV00095,GraphicsPro India,Printing,19000,2024-01-04
+INV00096,DocuCenter,Printing,9500,2024-10-11
+INV00097,SwiftMove Logistics,Logistics,14000,2024-05-10
+INV00098,FixIt Services,Maintenance,21500,2023-10-11
+INV00099,BusinessJet Bookings,Travel,68000,2023-06-12
+INV00100,CorporateTravel India,Travel,29500,2024-08-02
+INV00101,BusinessJet Bookings,Travel,49500,2023-06-06
+INV00102,TechSupplies Co,IT Equipment,69500,2024-11-06
+INV00103,BizAdvisors LLP,Consulting,275500,2022-12-30
+INV00104,SupplyChain Depot,Office Supplies,19000,2023-01-27
+INV00105,CorporateTravel India,Travel,5000,2024-02-09
+INV00106,FacilityPro,Maintenance,8000,2023-10-24
+INV00107,CompuWorld India,IT Equipment,49500,2023-10-27
+INV00108,TransCargo Ltd,Logistics,41000,2024-04-30
+INV00109,InfraTech Ltd,IT Equipment,67000,2023-05-18
+INV00110,DeskEssentials,Office Supplies,12000,2024-11-25
+INV00111,DocuCenter,Printing,11000,2023-10-15
+INV00112,StationeryWorld,Office Supplies,16500,2024-05-03
+INV00113,CodeCraft Software,Software,592000,2023-03-17
+INV00114,QuickPrint Solutions,Printing,5000,2024-09-18
+INV00115,CargoLink India,Logistics,35500,2023-04-05
+INV00116,McKinley Partners,Consulting,249000,2024-11-13
+INV00117,SecureIT Solutions,IT Equipment,33500,2024-07-25
+INV00118,CloudHardware Inc,IT Equipment,72500,2023-04-21
+INV00119,SupplyChain Depot,Office Supplies,13500,2024-12-24
+INV00120,SwiftMove Logistics,Logistics,72500,2024-04-12
+INV00121,BusinessJet Bookings,Travel,16000,2024-11-06
+INV00122,LuxuryTravel Corp,Travel,139000,2023-10-26
+INV00123,GraphicsPro India,Printing,7500,2023-01-03
+INV00124,AdWorld Media,Marketing,85000,2024-06-12
+INV00125,SupplyChain Depot,Office Supplies,16500,2023-10-06
+INV00126,StrategyFirst Consulting,Consulting,444500,2024-11-26
+INV00127,SwiftMove Logistics,Logistics,54500,2023-06-20
+INV00128,GreenClean Services,Maintenance,23500,2023-02-15
+INV00129,FastFreight Services,Logistics,51000,2023-05-26
+INV00130,CodeCraft Software,Software,80000,2024-12-18
+INV00131,BuildCare Solutions,Maintenance,8000,2024-02-23
+INV00132,FastFreight Services,Logistics,25000,2024-08-23
+INV00133,DeskEssentials,Office Supplies,14000,2023-04-17
+INV00134,SaaSPro India,Software,99000,2023-11-09
+INV00135,GraphicsPro India,Printing,24000,2023-11-24
+INV00136,FixIt Services,Maintenance,17000,2023-02-03
+INV00137,BusinessJet Bookings,Travel,27500,2023-04-12
+INV00138,McKinley Partners,Consulting,141500,2024-05-28
+INV00139,DeskEssentials,Office Supplies,16500,2024-08-20
+INV00140,FlyRight Travels,Travel,34500,2024-05-13
+INV00141,PowerGrid Services,Utilities,21500,2023-04-13
+INV00142,LuxuryTravel Corp,Travel,149000,2023-08-18
+INV00143,AdWorld Media,Marketing,43000,2023-08-11
+INV00144,FlyRight Travels,Travel,81500,2023-03-03
+INV00145,QuickPrint Solutions,Printing,6500,2023-11-17
+INV00146,SecureIT Solutions,IT Equipment,50500,2024-01-29
+INV00147,OfficeMax India,Office Supplies,16000,2023-07-07
+INV00148,MaintenancePlus,Maintenance,25000,2023-07-08
+INV00149,TripEase Services,Travel,21000,2024-08-23
+INV00150,StationeryWorld,Office Supplies,12000,2024-09-27
+INV00151,SecureIT Solutions,IT Equipment,78000,2023-08-24
+INV00152,SwiftMove Logistics,Logistics,28000,2024-11-22
+INV00153,TransCargo Ltd,Logistics,37500,2024-06-07
+INV00154,PaperPlus Co,Office Supplies,11500,2024-05-02
+INV00155,LogiTrans Pvt,Logistics,15500,2023-11-17
+INV00156,McKinley Partners,Consulting,141500,2024-05-28
+INV00157,OfficeMax India,Office Supplies,10000,2024-11-11
+INV00158,OfficeMax India,Office Supplies,9000,2023-12-22
+INV00159,PaperPlus Co,Office Supplies,13500,2023-11-21
+INV00160,McKinley Partners,Consulting,378500,2024-07-03
+INV00161,LogiTrans Pvt,Logistics,37000,2023-12-06
+INV00162,OfficeMax India,Office Supplies,10000,2023-06-23
+INV00163,TransCargo Ltd,Logistics,21500,2023-09-27
+INV00164,FixIt Services,Maintenance,18500,2024-04-16
+INV00165,AquaSupply Corp,Utilities,17000,2023-12-08
+INV00166,AdWorld Media,Marketing,55500,2024-04-15
+INV00167,FacilityPro,Maintenance,29500,2024-02-16
+INV00168,ByteForce Tech,IT Equipment,144500,2024-05-27
+INV00169,BizAdvisors LLP,Consulting,186000,2024-01-25
+INV00170,FacilityPro,Maintenance,11000,2024-06-16
+INV00171,StrategyFirst Consulting,Consulting,194500,2024-12-16
+INV00172,FacilityPro,Maintenance,19500,2023-11-10
+INV00173,PaperPlus Co,Office Supplies,12000,2023-03-20
+INV00174,TransCargo Ltd,Logistics,32000,2024-08-23
+INV00175,SupplyChain Depot,Office Supplies,10500,2024-06-13
+INV00176,BizAdvisors LLP,Consulting,303500,2024-10-25
+INV00177,BrandBoost Agency,Marketing,92500,2024-04-09
+INV00178,OfficeMax India,Office Supplies,48000,2024-06-04
+INV00179,BuildCare Solutions,Maintenance,13000,2023-02-28
+INV00180,ByteForce Tech,IT Equipment,71000,2024-08-26
+INV00181,FastFreight Services,Logistics,16500,2024-07-12
+INV00182,PrintHub,Printing,7000,2024-11-05
+INV00183,BrandBoost Agency,Marketing,77000,2023-02-07
+INV00184,DeskEssentials,Office Supplies,13500,2024-08-19
+INV00185,TechSupplies Co,IT Equipment,38000,2024-04-19
+INV00186,CreativeEdge Studios,Marketing,74500,2024-01-30
+INV00187,FacilityPro,Maintenance,16000,2023-10-20
+INV00188,TeleConnect Ltd,Utilities,35500,2024-02-26
+INV00189,DocuCenter,Printing,8500,2024-07-03
+INV00190,FacilityPro,Maintenance,13500,2023-06-19
+INV00191,TeleConnect Ltd,Utilities,31000,2024-08-09
+INV00192,CorporateTravel India,Travel,58500,2023-05-22
+INV00193,DigitalEdge Systems,IT Equipment,73000,2024-05-10
+INV00194,QuickPrint Solutions,Printing,6500,2024-05-31
+INV00195,SupplyChain Depot,Office Supplies,15500,2024-11-30
+INV00196,PaperPlus Co,Office Supplies,11000,2024-11-24
+INV00197,LogiTrans Pvt,Logistics,25500,2024-02-23
+INV00198,CloudHardware Inc,IT Equipment,83000,2024-03-11
+INV00199,DevTools Corp,Software,98500,2023-09-11
+INV00200,BrandBoost Agency,Marketing,92000,2023-11-09
+INV00201,DeskEssentials,Office Supplies,10500,2023-04-12
+INV00202,CodeCraft Software,Software,72000,2023-05-01
+INV00203,InfraTech Ltd,IT Equipment,55500,2024-11-01
+INV00204,DeskEssentials,Office Supplies,11000,2023-08-03
+INV00205,CloudHardware Inc,IT Equipment,90000,2023-04-14
+INV00206,SupplyChain Depot,Office Supplies,6500,2024-02-09
+INV00207,OfficeMax India,Office Supplies,9000,2024-12-13
+INV00208,StationeryWorld,Office Supplies,8500,2024-11-19
+INV00209,NetGear Distributors,IT Equipment,64000,2024-03-18
+INV00210,InfraTech Ltd,IT Equipment,118500,2024-04-14
+INV00211,NetGear Distributors,IT Equipment,32000,2023-05-16
+INV00212,BizAdvisors LLP,Consulting,227000,2023-01-12
+INV00213,FacilityPro,Maintenance,20000,2023-10-20
+INV00214,DocuCenter,Printing,6500,2024-05-07
+INV00215,DocuCenter,Printing,22000,2023-06-29
+INV00216,LicenseHub,Software,62500,2024-03-20
+INV00217,InfraTech Ltd,IT Equipment,193000,2024-12-23
+INV00218,FixIt Services,Maintenance,12500,2024-10-09
+INV00219,OfficeMax India,Office Supplies,72000,2023-02-10
+INV00220,LogiTrans Pvt,Logistics,16500,2024-07-26
+INV00221,SaaSPro India,Software,101000,2024-09-02
+INV00222,DigitalReach Marketing,Marketing,122000,2023-01-11
+INV00223,GraphicsPro India,Printing,8000,2024-11-15
+INV00224,TeleConnect Ltd,Utilities,39000,2024-02-26
+INV00225,LicenseHub,Software,95500,2024-04-05
+INV00226,GraphicsPro India,Printing,8500,2023-07-16
+INV00227,EliteConsult Partners,Consulting,559000,2023-06-05
+INV00228,CorporateTravel India,Travel,16500,2024-03-08
+INV00229,TripEase Services,Travel,106000,2023-03-10
+INV00230,TransCargo Ltd,Logistics,31000,2023-10-07
+INV00231,StationeryWorld,Office Supplies,12500,2023-05-03
+INV00232,McKinley Partners,Consulting,174500,2023-12-18
+INV00233,CargoLink India,Logistics,20000,2023-03-10
+INV00234,SwiftMove Logistics,Logistics,38000,2024-01-26
+INV00235,PrintHub,Printing,7000,2024-11-05
+INV00236,BizAdvisors LLP,Consulting,186000,2024-01-25
+INV00237,CloudServices Ltd,Software,91500,2024-01-10
+INV00238,DevTools Corp,Software,81000,2024-10-07
+INV00239,FacilityPro,Maintenance,16000,2023-05-16
+INV00240,PrintHub,Printing,8000,2023-01-18
+INV00241,DigitalEdge Systems,IT Equipment,68500,2024-06-12
+INV00242,SecureIT Solutions,IT Equipment,64500,2024-01-28
+INV00243,FlyRight Travels,Travel,48000,2024-02-14
+INV00244,TransCargo Ltd,Logistics,28000,2024-12-06
+INV00245,LicenseHub,Software,169500,2023-01-02
+INV00246,McKinley Partners,Consulting,149500,2024-05-20
+INV00247,LuxuryTravel Corp,Travel,101000,2023-05-25
+INV00248,CodeCraft Software,Software,73000,2024-11-01
+INV00249,MaintenancePlus,Maintenance,21000,2024-12-26
+INV00250,LogiTrans Pvt,Logistics,23500,2024-12-20
+INV00251,GreenClean Services,Maintenance,13000,2024-01-03
+INV00252,CargoLink India,Logistics,35500,2024-01-22
+INV00253,StationeryWorld,Office Supplies,6000,2024-08-03
+INV00254,PaperPlus Co,Office Supplies,14000,2024-03-22
+INV00255,LicenseHub,Software,121000,2023-04-28
+INV00256,FacilityPro,Maintenance,7500,2023-03-10
+INV00257,DocuCenter,Printing,8000,2023-10-06
+INV00258,AdWorld Media,Marketing,59000,2023-12-25
+INV00259,BuildCare Solutions,Maintenance,10500,2023-04-26
+INV00260,NetServices Provider,Utilities,15500,2024-03-08
+INV00261,FixIt Services,Maintenance,11500,2023-08-14
+INV00262,SecureIT Solutions,IT Equipment,36000,2023-12-01
+INV00263,MaintenancePlus,Maintenance,13000,2023-07-10
+INV00264,DigitalReach Marketing,Marketing,208000,2024-01-05
+INV00265,SaaSPro India,Software,75500,2023-07-28
+INV00266,FixIt Services,Maintenance,20500,2024-06-28
+INV00267,OfficeMax India,Office Supplies,20000,2024-02-27
+INV00268,StationeryWorld,Office Supplies,5500,2023-06-07
+INV00269,AquaSupply Corp,Utilities,24500,2024-12-03
+INV00270,SwiftMove Logistics,Logistics,22000,2024-12-13
+INV00271,DeskEssentials,Office Supplies,15500,2023-05-05
+INV00272,DevTools Corp,Software,128500,2023-03-31
+INV00273,FacilityPro,Maintenance,19000,2023-10-03
+INV00274,DocuCenter,Printing,4500,2023-10-20
+INV00275,AdWorld Media,Marketing,184500,2023-04-14
+INV00276,FastFreight Services,Logistics,30000,2023-05-01
+INV00277,PaperPlus Co,Office Supplies,10000,2024-01-20
+INV00278,TechSupplies Co,IT Equipment,55000,2023-10-20
+INV00279,PrintHub,Printing,14500,2024-10-30
+INV00280,StationeryWorld,Office Supplies,13500,2023-07-14
+INV00281,GreenClean Services,Maintenance,24500,2023-06-23
+INV00282,BizAdvisors LLP,Consulting,238500,2024-10-25
+INV00283,DeskEssentials,Office Supplies,35000,2024-07-10
+INV00284,LicenseHub,Software,83000,2024-02-16
+INV00285,AppStream Solutions,Software,65000,2024-07-15
+INV00286,Deloitte India,Consulting,155500,2023-05-26
+INV00287,PowerGrid Services,Utilities,30500,2023-11-17
+INV00288,DigitalEdge Systems,IT Equipment,51000,2023-07-21
+INV00289,SupplyChain Depot,Office Supplies,12500,2024-12-07
+INV00290,PrintHub,Printing,7000,2023-12-08
+INV00291,BrandBoost Agency,Marketing,72000,2023-01-21
+INV00292,CodeCraft Software,Software,72500,2024-11-01
+INV00293,StationeryWorld,Office Supplies,14500,2023-04-20
+INV00294,McKinley Partners,Consulting,386000,2024-03-20
+INV00295,SupplyChain Depot,Office Supplies,6000,2024-01-05
+INV00296,LicenseHub,Software,102500,2023-08-04
+INV00297,GraphicsPro India,Printing,10000,2023-08-05
+INV00298,AdWorld Media,Marketing,79500,2024-11-15
+INV00299,LicenseHub,Software,72500,2024-10-25
+INV00300,Deloitte India,Consulting,464000,2023-03-31
+INV00301,AquaSupply Corp,Utilities,20500,2023-02-18
+INV00302,DocuCenter,Printing,10500,2024-04-08
+INV00303,FixIt Services,Maintenance,23500,2023-09-27
+INV00304,BuildCare Solutions,Maintenance,16500,2024-05-17
+INV00305,StrategyFirst Consulting,Consulting,137500,2023-12-13
+INV00306,SupplyChain Depot,Office Supplies,13000,2024-08-21
+INV00307,MaintenancePlus,Maintenance,17000,2024-02-21
+INV00308,McKinley Partners,Consulting,110500,2024-11-06
+INV00309,CargoLink India,Logistics,37500,2024-07-24
+INV00310,PaperPlus Co,Office Supplies,15000,2024-02-16
+INV00311,OfficeMax India,Office Supplies,8500,2024-03-20
+INV00312,BusinessJet Bookings,Travel,9500,2024-05-14
+INV00313,StationeryWorld,Office Supplies,11500,2023-03-21
+INV00314,TransCargo Ltd,Logistics,25000,2023-10-13
+INV00315,TeleConnect Ltd,Utilities,25000,2024-04-02
+INV00316,GraphicsPro India,Printing,18000,2023-09-15
+INV00317,CodeCraft Software,Software,125500,2023-06-23
+INV00318,DigitalReach Marketing,Marketing,45500,2024-06-28
+INV00319,AdWorld Media,Marketing,111500,2024-12-13
+INV00320,BuildCare Solutions,Maintenance,15500,2024-05-09
+INV00321,DevTools Corp,Software,179500,2024-02-21
+INV00322,SwiftMove Logistics,Logistics,30500,2023-11-17
+INV00323,BrandBoost Agency,Marketing,97000,2023-03-22
+INV00324,SecureIT Solutions,IT Equipment,49000,2024-12-09
+INV00325,CreativeEdge Studios,Marketing,93500,2024-03-01
+INV00326,CloudHardware Inc,IT Equipment,51500,2023-02-10
+INV00327,LogiTrans Pvt,Logistics,29500,2024-11-25
+INV00328,OfficeMax India,Office Supplies,17500,2023-01-31
+INV00329,GraphicsPro India,Printing,8000,2023-03-07
+INV00330,CompuWorld India,IT Equipment,73500,2024-02-09
+INV00331,FacilityPro,Maintenance,43500,2023-11-24
+INV00332,DeskEssentials,Office Supplies,15000,2023-03-20
+INV00333,DeskEssentials,Office Supplies,20500,2024-05-02
+INV00334,DigitalReach Marketing,Marketing,53000,2024-10-22
+INV00335,CreativeEdge Studios,Marketing,162000,2024-03-18
+INV00336,PowerGrid Services,Utilities,39000,2023-05-16
+INV00337,TransCargo Ltd,Logistics,45000,2024-01-05
+INV00338,BusinessJet Bookings,Travel,103000,2024-12-05
+INV00339,SwiftMove Logistics,Logistics,13000,2024-02-19
+INV00340,OfficeMax India,Office Supplies,7500,2023-05-08
+INV00341,PowerGrid Services,Utilities,40000,2024-08-05
+INV00342,FacilityPro,Maintenance,16000,2023-01-13
+INV00343,PaperPlus Co,Office Supplies,10500,2024-09-30
+INV00344,SecureIT Solutions,IT Equipment,69500,2024-06-10
+INV00345,OfficeMax India,Office Supplies,27000,2023-06-09
+INV00346,BrandBoost Agency,Marketing,71000,2023-05-24
+INV00347,BusinessJet Bookings,Travel,98500,2024-01-31
+INV00348,AppStream Solutions,Software,111000,2023-10-13
+INV00349,DigitalReach Marketing,Marketing,77000,2023-11-23
+INV00350,EliteConsult Partners,Consulting,426000,2023-09-28
+INV00351,BrandBoost Agency,Marketing,115000,2023-12-28
+INV00352,BusinessJet Bookings,Travel,38500,2024-07-01
+INV00353,SwiftMove Logistics,Logistics,35500,2024-03-08
+INV00354,LogiTrans Pvt,Logistics,19000,2024-07-04
+INV00355,CompuWorld India,IT Equipment,55000,2024-11-25
+INV00356,AppStream Solutions,Software,118000,2023-02-14
+INV00357,AppStream Solutions,Software,98000,2023-02-15
+INV00358,AdWorld Media,Marketing,138500,2024-07-29
+INV00359,AquaSupply Corp,Utilities,17500,2023-01-27
+INV00360,DocuCenter,Printing,10500,2024-09-06
+INV00361,LogiTrans Pvt,Logistics,23500,2024-02-07
+INV00362,BusinessJet Bookings,Travel,38000,2024-11-22
+INV00363,GraphicsPro India,Printing,7500,2023-10-01
+INV00364,DeskEssentials,Office Supplies,11000,2023-09-11
+INV00365,QuickPrint Solutions,Printing,6000,2024-02-17
+INV00366,CreativeEdge Studios,Marketing,93000,2023-08-30
+INV00367,CompuWorld India,IT Equipment,70000,2023-03-20
+INV00368,OfficeMax India,Office Supplies,6000,2023-10-10
+INV00369,LogiTrans Pvt,Logistics,54500,2024-05-24
+INV00370,LogiTrans Pvt,Logistics,26000,2024-11-27
+INV00371,SecureIT Solutions,IT Equipment,69500,2024-09-03
+INV00372,SupplyChain Depot,Office Supplies,22000,2024-10-08
+INV00373,AdWorld Media,Marketing,89000,2024-12-23
+INV00374,FacilityPro,Maintenance,14000,2024-04-06
+INV00375,TripEase Services,Travel,46500,2023-12-08
+INV00376,FlyRight Travels,Travel,41000,2023-09-15
+INV00377,TechSupplies Co,IT Equipment,75000,2023-10-04
+INV00378,SupplyChain Depot,Office Supplies,15000,2024-08-13
+INV00379,LogiTrans Pvt,Logistics,48500,2023-09-06
+INV00380,GraphicsPro India,Printing,11500,2024-06-19
+INV00381,BuildCare Solutions,Maintenance,16500,2023-05-24
+INV00382,Deloitte India,Consulting,50500,2024-10-04
+INV00383,DigitalEdge Systems,IT Equipment,49000,2023-05-01
+INV00384,PowerGrid Services,Utilities,70000,2023-03-16
+INV00385,LogiTrans Pvt,Logistics,27500,2024-11-26
+INV00386,PaperPlus Co,Office Supplies,15000,2023-08-17
+INV00387,PaperPlus Co,Office Supplies,16000,2024-07-24
+INV00388,AppStream Solutions,Software,109000,2023-07-03
+INV00389,GreenClean Services,Maintenance,16000,2024-02-29
+INV00390,MaintenancePlus,Maintenance,11000,2023-10-18
+INV00391,McKinley Partners,Consulting,147000,2024-09-10
+INV00392,CloudHardware Inc,IT Equipment,71500,2023-08-10
+INV00393,AppStream Solutions,Software,61000,2023-11-17
+INV00394,LicenseHub,Software,59500,2024-09-20
+INV00395,SwiftMove Logistics,Logistics,28000,2024-08-26
+INV00396,PaperPlus Co,Office Supplies,22500,2023-11-24
+INV00397,AppStream Solutions,Software,83000,2023-04-14
+INV00398,LogiTrans Pvt,Logistics,34500,2024-10-22
+INV00399,StationeryWorld,Office Supplies,23000,2024-10-21
+INV00400,SupplyChain Depot,Office Supplies,14000,2023-04-06
+INV00401,LogiTrans Pvt,Logistics,27000,2023-02-10
+INV00402,LicenseHub,Software,102500,2023-08-04
+INV00403,InfraTech Ltd,IT Equipment,43500,2023-02-09
+INV00404,FastFreight Services,Logistics,19000,2024-06-27
+INV00405,CargoLink India,Logistics,16500,2024-02-13
+INV00406,BusinessJet Bookings,Travel,51000,2024-11-01
+INV00407,TeleConnect Ltd,Utilities,39500,2023-11-08
+INV00408,PrintHub,Printing,6500,2023-11-17
+INV00409,BusinessJet Bookings,Travel,37500,2024-02-13
+INV00410,BusinessJet Bookings,Travel,43500,2023-02-17
+INV00411,BusinessJet Bookings,Travel,91500,2024-08-12
+INV00412,FastFreight Services,Logistics,26500,2023-05-26
+INV00413,BuildCare Solutions,Maintenance,18000,2024-03-15
+INV00414,SecureIT Solutions,IT Equipment,143500,2024-11-29
+INV00415,TechSupplies Co,IT Equipment,88000,2024-03-22
+INV00416,CodeCraft Software,Software,94000,2023-05-30
+INV00417,McKinley Partners,Consulting,168500,2024-07-11
+INV00418,CargoLink India,Logistics,36500,2023-04-27
+INV00419,SwiftMove Logistics,Logistics,30000,2023-06-27
+INV00420,CorporateTravel India,Travel,229000,2023-11-19
+INV00421,StationeryWorld,Office Supplies,13500,2024-07-04
+INV00422,CreativeEdge Studios,Marketing,21500,2023-11-07
+INV00423,DeskEssentials,Office Supplies,8000,2024-03-28
+INV00424,QuickPrint Solutions,Printing,18000,2023-05-19
+INV00425,CorporateTravel India,Travel,72500,2024-12-18
+INV00426,GreenClean Services,Maintenance,23000,2024-06-18
+INV00427,PwC Advisory,Consulting,200500,2023-03-24
+INV00428,TechSupplies Co,IT Equipment,70500,2024-09-19
+INV00429,LogiTrans Pvt,Logistics,33500,2024-12-13
+INV00430,InfraTech Ltd,IT Equipment,44500,2023-10-02
+INV00431,InfraTech Ltd,IT Equipment,49500,2024-07-01
+INV00432,PrintHub,Printing,12500,2023-01-24
+INV00433,CargoLink India,Logistics,33500,2023-10-09
+INV00434,NetGear Distributors,IT Equipment,69500,2024-06-20
+INV00435,DigitalEdge Systems,IT Equipment,35000,2023-11-08
+INV00436,CorporateTravel India,Travel,28500,2024-03-08
+INV00437,FlyRight Travels,Travel,17000,2024-08-23
+INV00438,NetServices Provider,Utilities,39500,2024-10-01
+INV00439,CorporateTravel India,Travel,33000,2023-05-01
+INV00440,FacilityPro,Maintenance,13500,2023-07-11
+INV00441,CodeCraft Software,Software,81500,2024-04-11
+INV00442,FacilityPro,Maintenance,18000,2024-09-20
+INV00443,FacilityPro,Maintenance,22000,2023-05-08
+INV00444,BuildCare Solutions,Maintenance,14500,2024-11-18
+INV00445,PrintHub,Printing,10500,2024-03-01
+INV00446,DeskEssentials,Office Supplies,6000,2024-10-22
+INV00447,DigitalEdge Systems,IT Equipment,60500,2023-08-21
+INV00448,FixIt Services,Maintenance,20000,2024-03-20
+INV00449,PaperPlus Co,Office Supplies,15000,2023-09-19
+INV00450,BuildCare Solutions,Maintenance,27000,2023-11-29
+INV00451,DeskEssentials,Office Supplies,16500,2024-10-25
+INV00452,GraphicsPro India,Printing,9500,2023-02-03
+INV00453,SaaSPro India,Software,78000,2023-04-14
+INV00454,DigitalEdge Systems,IT Equipment,140000,2023-06-30
+INV00455,DigitalReach Marketing,Marketing,318000,2024-03-11
+INV00456,FastFreight Services,Logistics,35000,2023-06-19
+INV00457,TransCargo Ltd,Logistics,27000,2024-01-15
+INV00458,GraphicsPro India,Printing,4000,2024-07-26
+INV00459,PrintHub,Printing,12000,2023-01-27
+INV00460,LicenseHub,Software,49500,2023-08-20
+INV00461,GraphicsPro India,Printing,2000,2023-02-17
+INV00462,TransCargo Ltd,Logistics,44500,2024-03-03
+INV00463,CorporateTravel India,Travel,23500,2023-05-05
+INV00464,SecureIT Solutions,IT Equipment,149000,2024-06-20
+INV00465,BrandBoost Agency,Marketing,120500,2024-04-27
+INV00466,BusinessJet Bookings,Travel,30000,2024-05-25
+INV00467,DocuCenter,Printing,8500,2024-12-14
+INV00468,SupplyChain Depot,Office Supplies,20500,2024-09-09
+INV00469,DeskEssentials,Office Supplies,13000,2024-05-22
+INV00470,BrandBoost Agency,Marketing,80500,2023-09-23
+INV00471,LogiTrans Pvt,Logistics,27500,2023-02-16
+INV00472,DevTools Corp,Software,95500,2024-01-05
+INV00473,DeskEssentials,Office Supplies,8500,2024-04-25
+INV00474,BuildCare Solutions,Maintenance,23500,2023-10-26
+INV00475,GreenClean Services,Maintenance,10000,2024-07-05
+INV00476,PowerGrid Services,Utilities,52500,2024-05-08
+INV00477,DocuCenter,Printing,5500,2024-08-21
+INV00478,CreativeEdge Studios,Marketing,54500,2024-09-23
+INV00479,SecureIT Solutions,IT Equipment,63000,2024-09-03
+INV00480,TechSupplies Co,IT Equipment,75000,2023-10-04
+INV00481,GraphicsPro India,Printing,8000,2024-02-09
+INV00482,ByteForce Tech,IT Equipment,56000,2023-10-15
+INV00483,ByteForce Tech,IT Equipment,48500,2024-04-29
+INV00484,SwiftMove Logistics,Logistics,62500,2023-01-13
+INV00485,CloudServices Ltd,Software,183000,2023-07-27
+INV00486,SupplyChain Depot,Office Supplies,11000,2024-05-10
+INV00487,LogiTrans Pvt,Logistics,17000,2023-05-26
+INV00488,NetServices Provider,Utilities,10000,2024-02-23
+INV00489,PaperPlus Co,Office Supplies,14000,2024-08-26
+INV00490,BusinessJet Bookings,Travel,65000,2023-08-09
+INV00491,DeskEssentials,Office Supplies,11500,2023-04-21
+INV00492,InfraTech Ltd,IT Equipment,56500,2024-07-21
+INV00493,LicenseHub,Software,136000,2024-04-15
+INV00494,CargoLink India,Logistics,24000,2024-04-06
+INV00495,OfficeMax India,Office Supplies,9000,2024-05-30
+INV00496,AdWorld Media,Marketing,72000,2023-10-04
+INV00497,FacilityPro,Maintenance,24000,2023-08-04
+INV00498,TransCargo Ltd,Logistics,12000,2024-12-04
+INV00499,CloudServices Ltd,Software,38000,2024-01-19
+INV00500,CreativeEdge Studios,Marketing,71500,2023-04-28
+INV00501,DeskEssentials,Office Supplies,13500,2024-11-15
+INV00502,CodeCraft Software,Software,111500,2023-09-04
+INV00503,FlyRight Travels,Travel,38000,2024-03-13
+INV00504,FlyRight Travels,Travel,52000,2024-09-18
+INV00505,TechSupplies Co,IT Equipment,40000,2024-01-26
+INV00506,SaaSPro India,Software,82500,2024-08-30
+INV00507,QuickPrint Solutions,Printing,13500,2023-10-13
+INV00508,GraphicsPro India,Printing,11500,2023-11-02
+INV00509,FacilityPro,Maintenance,23000,2024-04-16
+INV00510,LogiTrans Pvt,Logistics,36000,2023-02-20
+INV00511,MaintenancePlus,Maintenance,17500,2024-01-09
+INV00512,TransCargo Ltd,Logistics,38000,2023-10-17
+INV00513,DigitalReach Marketing,Marketing,109000,2024-06-27
+INV00514,CreativeEdge Studios,Marketing,168500,2023-06-19
+INV00515,DeskEssentials,Office Supplies,13000,2023-10-31
+INV00516,MaintenancePlus,Maintenance,10500,2023-06-27
+INV00517,DocuCenter,Printing,9500,2024-12-27
+INV00518,LicenseHub,Software,85000,2024-11-22
+INV00519,TransCargo Ltd,Logistics,32000,2024-10-31
+INV00520,BizAdvisors LLP,Consulting,99500,2023-01-07
+INV00521,MaintenancePlus,Maintenance,18000,2024-04-12
+INV00522,BusinessJet Bookings,Travel,32000,2023-06-02
+INV00523,NetGear Distributors,IT Equipment,30000,2024-07-03
+INV00524,AppStream Solutions,Software,120000,2023-11-20
+INV00525,SecureIT Solutions,IT Equipment,19500,2024-01-24
+INV00526,AquaSupply Corp,Utilities,66500,2024-09-06
+INV00527,MaintenancePlus,Maintenance,10500,2023-06-29
+INV00528,SwiftMove Logistics,Logistics,14500,2023-05-22
+INV00529,SupplyChain Depot,Office Supplies,14500,2024-08-02
+INV00530,StationeryWorld,Office Supplies,18000,2024-06-24
+INV00531,OfficeMax India,Office Supplies,12500,2023-03-17
+INV00532,StationeryWorld,Office Supplies,18500,2023-05-16
+INV00533,TeleConnect Ltd,Utilities,37000,2024-04-26
+INV00534,SupplyChain Depot,Office Supplies,15000,2023-06-22
+INV00535,SwiftMove Logistics,Logistics,25500,2024-05-20
+INV00536,StrategyFirst Consulting,Consulting,194500,2024-07-05
+INV00537,StationeryWorld,Office Supplies,12500,2023-06-28
+INV00538,SupplyChain Depot,Office Supplies,33000,2024-01-05
+INV00539,GraphicsPro India,Printing,12000,2023-03-03
+INV00540,SwiftMove Logistics,Logistics,16500,2024-03-15
+INV00541,CargoLink India,Logistics,24500,2024-03-15
+INV00542,TransCargo Ltd,Logistics,16500,2023-08-10
+INV00543,FixIt Services,Maintenance,19000,2023-03-27
+INV00544,MaintenancePlus,Maintenance,26500,2023-01-22
+INV00545,TechSupplies Co,IT Equipment,36500,2023-09-25
+INV00546,AdWorld Media,Marketing,51000,2024-06-28
+INV00547,MaintenancePlus,Maintenance,28000,2024-12-13
+INV00548,PaperPlus Co,Office Supplies,29500,2024-10-14
+INV00549,DeskEssentials,Office Supplies,17000,2024-11-22
+INV00550,LicenseHub,Software,35500,2023-12-08
+INV00551,PrintHub,Printing,13000,2024-01-05
+INV00552,SupplyChain Depot,Office Supplies,10000,2024-07-25
+INV00553,FastFreight Services,Logistics,73500,2024-10-25
+INV00554,BrandBoost Agency,Marketing,58000,2023-04-07
+INV00555,CloudServices Ltd,Software,120000,2023-03-16
+INV00556,SwiftMove Logistics,Logistics,22000,2023-05-29
+INV00557,FastFreight Services,Logistics,16500,2024-08-07
+INV00558,NetGear Distributors,IT Equipment,40500,2024-07-18
+INV00559,CloudServices Ltd,Software,78500,2024-05-15
+INV00560,FlyRight Travels,Travel,35500,2024-01-21
+INV00561,StationeryWorld,Office Supplies,29500,2024-11-22
+INV00562,GraphicsPro India,Printing,6500,2023-04-24
+INV00563,PremiumTech Solutions,IT Equipment,232000,2024-05-10
+INV00564,BuildCare Solutions,Maintenance,37000,2024-08-16
+INV00565,BusinessJet Bookings,Travel,25500,2024-07-09
+INV00566,TripEase Services,Travel,31500,2024-11-12
+INV00567,GraphicsPro India,Printing,5500,2024-12-27
+INV00568,AppStream Solutions,Software,87000,2024-06-14
+INV00569,NetGear Distributors,IT Equipment,87000,2023-11-20
+INV00570,GreenClean Services,Maintenance,12000,2024-08-06
+INV00571,TechSupplies Co,IT Equipment,82000,2023-09-29
+INV00572,DigitalReach Marketing,Marketing,84000,2023-06-30
+INV00573,PaperPlus Co,Office Supplies,13000,2024-08-05
+INV00574,CargoLink India,Logistics,20500,2023-04-24
+INV00575,LogiTrans Pvt,Logistics,74500,2024-08-30
+INV00576,AquaSupply Corp,Utilities,20500,2024-04-04
+INV00577,FacilityPro,Maintenance,18500,2024-02-27
+INV00578,BrandBoost Agency,Marketing,160500,2024-04-04
+INV00579,FacilityPro,Maintenance,14500,2023-12-08
+INV00580,SaaSPro India,Software,64000,2023-05-04
+INV00581,PaperPlus Co,Office Supplies,17000,2024-10-01
+INV00582,GraphicsPro India,Printing,8000,2023-04-28
+INV00583,CompuWorld India,IT Equipment,51000,2023-06-05
+INV00584,AdWorld Media,Marketing,161500,2023-10-13
+INV00585,PwC Advisory,Consulting,180000,2024-06-04
+INV00586,TransCargo Ltd,Logistics,47500,2023-12-01
+INV00587,FlyRight Travels,Travel,31000,2023-03-17
+INV00588,GraphicsPro India,Printing,10500,2024-04-19
+INV00589,AdWorld Media,Marketing,51500,2023-05-23
+INV00590,FastFreight Services,Logistics,26500,2023-05-26
+INV00591,BizAdvisors LLP,Consulting,88500,2023-08-25
+INV00592,McKinley Partners,Consulting,160500,2024-11-22
+INV00593,FacilityPro,Maintenance,22500,2023-03-06
+INV00594,DigitalReach Marketing,Marketing,274000,2024-10-12
+INV00595,CargoLink India,Logistics,73500,2024-10-11
+INV00596,OfficeMax India,Office Supplies,14000,2024-01-25
+INV00597,BizAdvisors LLP,Consulting,187000,2023-11-14
+INV00598,BuildCare Solutions,Maintenance,12500,2023-01-31
+INV00599,McKinley Partners,Consulting,115500,2023-07-21
+INV00600,DeskEssentials,Office Supplies,13000,2023-07-20
+INV00601,AdWorld Media,Marketing,72500,2024-05-20
+INV00602,PwC Advisory,Consulting,428500,2023-01-13
+INV00603,Deloitte India,Consulting,841000,2024-04-09
+INV00604,CodeCraft Software,Software,49500,2024-08-18
+INV00605,DeskEssentials,Office Supplies,13000,2024-12-17
+INV00606,PowerGrid Services,Utilities,33500,2024-04-30
+INV00607,MaintenancePlus,Maintenance,17500,2024-07-12
+INV00608,FacilityPro,Maintenance,118000,2023-05-03
+INV00609,BizAdvisors LLP,Consulting,179000,2024-09-14
+INV00610,CompuWorld India,IT Equipment,71000,2024-06-14
+INV00611,PaperPlus Co,Office Supplies,7500,2024-09-06
+INV00612,FacilityPro,Maintenance,17000,2024-02-04
+INV00613,AppStream Solutions,Software,104500,2024-10-22
+INV00614,DigitalReach Marketing,Marketing,65000,2023-11-17
+INV00615,AppStream Solutions,Software,69500,2023-03-10
+INV00616,StationeryWorld,Office Supplies,9500,2023-08-28
+INV00617,LogiTrans Pvt,Logistics,27000,2023-01-23
+INV00618,CloudHardware Inc,IT Equipment,99500,2024-08-15
+INV00619,DevTools Corp,Software,74500,2024-10-17
+INV00620,GreenClean Services,Maintenance,16500,2024-12-31
+INV00621,FastFreight Services,Logistics,12000,2023-10-02
+INV00622,FastFreight Services,Logistics,72500,2024-05-05
+INV00623,SaaSPro India,Software,65500,2024-01-24
+INV00624,OfficeMax India,Office Supplies,12000,2023-12-21
+INV00625,BrandBoost Agency,Marketing,244500,2024-09-30
+INV00626,InfraTech Ltd,IT Equipment,44500,2023-06-02
+INV00627,StationeryWorld,Office Supplies,13000,2023-11-01
+INV00628,CreativeEdge Studios,Marketing,96500,2024-03-15
+INV00629,NetGear Distributors,IT Equipment,39000,2023-02-20
+INV00630,CreativeEdge Studios,Marketing,95000,2023-12-05
+INV00631,EliteConsult Partners,Consulting,615000,2023-10-04
+INV00632,CargoLink India,Logistics,70500,2023-05-23
+INV00633,DeskEssentials,Office Supplies,13000,2024-07-08
+INV00634,DigitalReach Marketing,Marketing,106000,2024-03-15
+INV00635,InfraTech Ltd,IT Equipment,73000,2023-01-17
+INV00636,Deloitte India,Consulting,198500,2023-12-08
+INV00637,FixIt Services,Maintenance,16500,2023-04-06
+INV00638,FastFreight Services,Logistics,41000,2023-01-20
+INV00639,QuickPrint Solutions,Printing,14000,2023-06-21
+INV00640,SupplyChain Depot,Office Supplies,12000,2024-11-29
+INV00641,AquaSupply Corp,Utilities,19500,2023-08-19
+INV00642,FixIt Services,Maintenance,14500,2024-06-20
+INV00643,FastFreight Services,Logistics,26500,2024-06-24
+INV00644,TransCargo Ltd,Logistics,16500,2023-08-24
+INV00645,SupplyChain Depot,Office Supplies,7000,2023-06-28
+INV00646,DocuCenter,Printing,10500,2024-09-03
+INV00647,CloudHardware Inc,IT Equipment,129500,2023-02-28
+INV00648,MaintenancePlus,Maintenance,16500,2023-12-22
+INV00649,DigitalEdge Systems,IT Equipment,42500,2023-05-29
+INV00650,LicenseHub,Software,196000,2023-05-29
+INV00651,SecureIT Solutions,IT Equipment,21000,2024-05-03
+INV00652,NetGear Distributors,IT Equipment,69500,2023-09-21
+INV00653,GraphicsPro India,Printing,6500,2023-12-20
+INV00654,NetGear Distributors,IT Equipment,28000,2023-04-27
+INV00655,AdWorld Media,Marketing,93500,2023-12-14
+INV00656,McKinley Partners,Consulting,316000,2023-12-27
+INV00657,FlyRight Travels,Travel,68000,2023-11-17
+INV00658,DigitalReach Marketing,Marketing,215000,2024-03-29
+INV00659,TechSupplies Co,IT Equipment,48500,2023-11-10
+INV00660,EliteConsult Partners,Consulting,597000,2023-05-07
+INV00661,DocuCenter,Printing,8000,2023-01-16
+INV00662,CorporateTravel India,Travel,29000,2023-01-26
+INV00663,DigitalReach Marketing,Marketing,109000,2024-04-19
+INV00664,FacilityPro,Maintenance,18500,2024-06-07
+INV00665,FastFreight Services,Logistics,35500,2023-08-15
+INV00666,PaperPlus Co,Office Supplies,7500,2024-06-28
+INV00667,InfraTech Ltd,IT Equipment,29500,2023-09-20
+INV00668,SupplyChain Depot,Office Supplies,12500,2023-09-01
+INV00669,TripEase Services,Travel,32000,2024-07-03
+INV00670,CorporateTravel India,Travel,93000,2024-01-25
+INV00671,McKinley Partners,Consulting,239500,2024-09-17
+INV00672,FlyRight Travels,Travel,6000,2024-06-19
+INV00673,DevTools Corp,Software,66000,2024-12-20
+INV00674,MaintenancePlus,Maintenance,6000,2023-05-23
+INV00675,ByteForce Tech,IT Equipment,30000,2024-01-10
+INV00676,DigitalReach Marketing,Marketing,100500,2024-09-27
+INV00677,SwiftMove Logistics,Logistics,68000,2023-05-16
+INV00678,SupplyChain Depot,Office Supplies,10500,2023-03-28
+INV00679,FacilityPro,Maintenance,16000,2023-06-23
+INV00680,LicenseHub,Software,123500,2024-03-01
+INV00681,GraphicsPro India,Printing,9000,2023-09-22
+INV00682,ByteForce Tech,IT Equipment,110500,2023-04-24
+INV00683,SwiftMove Logistics,Logistics,76500,2024-06-12
+INV00684,TripEase Services,Travel,52000,2024-06-18
+INV00685,CreativeEdge Studios,Marketing,51000,2024-05-31
+INV00686,DeskEssentials,Office Supplies,8500,2023-10-20
+INV00687,GreenClean Services,Maintenance,23000,2023-12-18
+INV00688,DigitalEdge Systems,IT Equipment,86000,2023-07-19
+INV00689,FixIt Services,Maintenance,23500,2024-11-29
+INV00690,BusinessJet Bookings,Travel,21000,2024-07-18
+INV00691,SecureIT Solutions,IT Equipment,39000,2024-08-09
+INV00692,DeskEssentials,Office Supplies,14500,2023-12-15
+INV00693,LogiTrans Pvt,Logistics,20500,2023-09-19
+INV00694,InfraTech Ltd,IT Equipment,57000,2023-07-21
+INV00695,FixIt Services,Maintenance,16000,2023-09-29
+INV00696,StationeryWorld,Office Supplies,11000,2023-01-02
+INV00697,FastFreight Services,Logistics,23000,2024-06-21
+INV00698,ByteForce Tech,IT Equipment,103500,2024-05-03
+INV00699,DigitalReach Marketing,Marketing,68500,2024-04-10
+INV00700,NetGear Distributors,IT Equipment,59500,2024-04-09
+INV00701,GraphicsPro India,Printing,8000,2024-02-23
+INV00702,SecureIT Solutions,IT Equipment,98500,2023-01-27
+INV00703,LuxuryTravel Corp,Travel,92000,2024-05-23
+INV00704,OfficeMax India,Office Supplies,10000,2024-12-03
+INV00705,AppStream Solutions,Software,82000,2024-04-05
+INV00706,SupplyChain Depot,Office Supplies,12500,2023-11-04
+INV00707,OfficeMax India,Office Supplies,10500,2023-02-06
+INV00708,GreenClean Services,Maintenance,6500,2023-04-13
+INV00709,LogiTrans Pvt,Logistics,76500,2024-12-06
+INV00710,BrandBoost Agency,Marketing,81000,2024-08-12
+INV00711,AdWorld Media,Marketing,123500,2024-11-05
+INV00712,DevTools Corp,Software,111500,2023-10-18
+INV00713,CompuWorld India,IT Equipment,37000,2023-10-06
+INV00714,SecureIT Solutions,IT Equipment,25000,2023-10-13
+INV00715,Deloitte India,Consulting,131500,2023-07-03
+INV00716,BrandBoost Agency,Marketing,80500,2023-02-13
+INV00717,SwiftMove Logistics,Logistics,23000,2023-07-12
+INV00718,TeleConnect Ltd,Utilities,32500,2023-10-16
+INV00719,AdWorld Media,Marketing,99000,2023-04-06
+INV00720,GreenClean Services,Maintenance,16500,2024-07-22
+INV00721,TechSupplies Co,IT Equipment,44000,2024-01-19
+INV00722,InfraTech Ltd,IT Equipment,78000,2023-09-06
+INV00723,SecureIT Solutions,IT Equipment,83000,2024-04-24
+INV00724,PrintHub,Printing,9500,2024-08-27
+INV00725,GraphicsPro India,Printing,9500,2023-11-28
+INV00726,FixIt Services,Maintenance,26000,2023-02-28
+INV00727,FixIt Services,Maintenance,15000,2024-02-23
+INV00728,DeskEssentials,Office Supplies,12000,2023-02-09
+INV00729,StationeryWorld,Office Supplies,34500,2024-10-23
+INV00730,PaperPlus Co,Office Supplies,8500,2023-06-30
+INV00731,BuildCare Solutions,Maintenance,20500,2023-05-01
+INV00732,CreativeEdge Studios,Marketing,48500,2024-03-20
+INV00733,DevTools Corp,Software,98500,2023-09-13
+INV00734,AdWorld Media,Marketing,97000,2023-05-24
+INV00735,DigitalEdge Systems,IT Equipment,56500,2024-03-25
+INV00736,PaperPlus Co,Office Supplies,10000,2024-01-17
+INV00737,LuxuryTravel Corp,Travel,164000,2023-08-25
+INV00738,PaperPlus Co,Office Supplies,29000,2023-07-14
+INV00739,PrintHub,Printing,8000,2023-08-14
+INV00740,FixIt Services,Maintenance,22500,2023-05-15
+INV00741,StationeryWorld,Office Supplies,8000,2023-12-29
+INV00742,SaaSPro India,Software,109000,2023-11-16
+INV00743,TransCargo Ltd,Logistics,59500,2024-04-24
+INV00744,DocuCenter,Printing,10000,2023-12-25
+INV00745,BuildCare Solutions,Maintenance,17500,2023-02-01
+INV00746,FacilityPro,Maintenance,10500,2024-11-07
+INV00747,StationeryWorld,Office Supplies,14000,2023-01-30
+INV00748,TransCargo Ltd,Logistics,12500,2024-05-21
+INV00749,BuildCare Solutions,Maintenance,15500,2023-09-28
+INV00750,InfraTech Ltd,IT Equipment,24000,2024-04-26
+INV00751,SupplyChain Depot,Office Supplies,5000,2024-10-22
+INV00752,FixIt Services,Maintenance,19000,2023-10-06
+INV00753,SwiftMove Logistics,Logistics,31000,2024-01-10
+INV00754,MaintenancePlus,Maintenance,11500,2023-07-04
+INV00755,LogiTrans Pvt,Logistics,39000,2023-10-17
+INV00756,CodeCraft Software,Software,113000,2024-10-08
+INV00757,FastFreight Services,Logistics,16500,2024-08-14
+INV00758,PrintHub,Printing,19000,2023-10-20
+INV00759,OfficeMax India,Office Supplies,12000,2024-05-24
+INV00760,SupplyChain Depot,Office Supplies,10000,2023-07-31
+INV00761,DeskEssentials,Office Supplies,31000,2023-09-28
+INV00762,OfficeMax India,Office Supplies,12000,2024-05-03
+INV00763,TransCargo Ltd,Logistics,40500,2024-04-12
+INV00764,BusinessJet Bookings,Travel,43000,2024-12-11
+INV00765,DigitalEdge Systems,IT Equipment,69000,2023-05-12
+INV00766,MaintenancePlus,Maintenance,14000,2024-05-24
+INV00767,SaaSPro India,Software,303000,2023-10-20
+INV00768,FacilityPro,Maintenance,24000,2023-06-02
+INV00769,CreativeEdge Studios,Marketing,174000,2024-11-12
+INV00770,AppStream Solutions,Software,66000,2024-08-12
+INV00771,TeleConnect Ltd,Utilities,36000,2024-02-28
+INV00772,SecureIT Solutions,IT Equipment,60000,2023-04-24
+INV00773,StationeryWorld,Office Supplies,11000,2024-06-15
+INV00774,GreenClean Services,Maintenance,16000,2023-12-27
+INV00775,NetServices Provider,Utilities,26500,2024-03-04
+INV00776,DigitalEdge Systems,IT Equipment,78500,2023-01-17
+INV00777,TripEase Services,Travel,60000,2024-08-09
+INV00778,NetServices Provider,Utilities,37000,2023-10-06
+INV00779,CreativeEdge Studios,Marketing,102000,2024-10-25
+INV00780,GraphicsPro India,Printing,16000,2023-03-31
+INV00781,SupplyChain Depot,Office Supplies,7500,2024-03-07
+INV00782,LicenseHub,Software,134500,2024-07-26
+INV00783,NetGear Distributors,IT Equipment,48000,2024-04-19
+INV00784,ByteForce Tech,IT Equipment,63500,2024-09-03
+INV00785,FacilityPro,Maintenance,43000,2024-01-14
+INV00786,TripEase Services,Travel,28500,2023-08-07
+INV00787,AppStream Solutions,Software,92500,2024-07-29
+INV00788,AdWorld Media,Marketing,99500,2023-05-19
+INV00789,InfraTech Ltd,IT Equipment,21000,2023-12-08
+INV00790,OfficeMax India,Office Supplies,32500,2024-10-24
+INV00791,QuickPrint Solutions,Printing,9000,2024-10-27
+INV00792,FastFreight Services,Logistics,17500,2023-04-01
+INV00793,BusinessJet Bookings,Travel,32500,2024-02-24
+INV00794,FixIt Services,Maintenance,16500,2023-10-15
+INV00795,OfficeMax India,Office Supplies,19000,2024-12-02
+INV00796,Deloitte India,Consulting,646000,2023-02-24
+INV00797,AdWorld Media,Marketing,87500,2023-07-19
+INV00798,InfraTech Ltd,IT Equipment,83000,2024-05-10
+INV00799,SupplyChain Depot,Office Supplies,9000,2023-09-08
+INV00800,MaintenancePlus,Maintenance,5000,2024-08-26
+INV00801,FixIt Services,Maintenance,19500,2024-02-12
+INV00802,OfficeMax India,Office Supplies,13000,2023-07-28
+INV00803,SupplyChain Depot,Office Supplies,23000,2023-01-11
+INV00804,FixIt Services,Maintenance,15000,2024-11-14
+INV00805,DigitalReach Marketing,Marketing,146500,2023-10-25
+INV00806,PwC Advisory,Consulting,414500,2023-01-06
+INV00807,DeskEssentials,Office Supplies,11000,2024-01-15
+INV00808,DocuCenter,Printing,10500,2024-03-01
+INV00809,FacilityPro,Maintenance,22500,2023-07-14
+INV00810,BrandBoost Agency,Marketing,491000,2023-02-09
+INV00811,DeskEssentials,Office Supplies,8500,2024-01-19
+INV00812,CorporateTravel India,Travel,99500,2024-10-17
+INV00813,CompuWorld India,IT Equipment,61500,2023-06-16
+INV00814,DocuCenter,Printing,6500,2023-05-11
+INV00815,CargoLink India,Logistics,14500,2023-09-05
+INV00816,SecureIT Solutions,IT Equipment,17000,2024-07-20
+INV00817,GraphicsPro India,Printing,4000,2024-12-14
+INV00818,TransCargo Ltd,Logistics,41500,2024-04-25
+INV00819,DeskEssentials,Office Supplies,31500,2024-03-13
+INV00820,DeskEssentials,Office Supplies,6000,2024-03-14
+INV00821,SaaSPro India,Software,110500,2024-05-31
+INV00822,CodeCraft Software,Software,42500,2023-06-20
+INV00823,SwiftMove Logistics,Logistics,38500,2024-12-11
+INV00824,CreativeEdge Studios,Marketing,91500,2023-02-16
+INV00825,OfficeMax India,Office Supplies,9000,2023-12-22
+INV00826,QuickPrint Solutions,Printing,10000,2023-01-31
+INV00827,FixIt Services,Maintenance,25500,2024-08-16
+INV00828,LuxuryTravel Corp,Travel,119000,2024-02-21
+INV00829,BizAdvisors LLP,Consulting,488500,2023-07-21
+INV00830,BuildCare Solutions,Maintenance,15500,2023-11-24
+INV00831,DigitalReach Marketing,Marketing,60000,2023-06-06
+INV00832,LogiTrans Pvt,Logistics,21500,2024-10-18
+INV00833,FacilityPro,Maintenance,19000,2024-07-19
+INV00834,CargoLink India,Logistics,79500,2023-06-27
+INV00835,PrintHub,Printing,7500,2023-07-18
+INV00836,TransCargo Ltd,Logistics,29000,2023-09-20
+INV00837,CodeCraft Software,Software,131500,2023-01-05
+INV00838,DocuCenter,Printing,4500,2023-04-11
+INV00839,FixIt Services,Maintenance,20500,2023-12-25
+INV00840,CorporateTravel India,Travel,11500,2024-08-21
+INV00841,AquaSupply Corp,Utilities,17000,2024-11-01
+INV00842,CargoLink India,Logistics,30000,2024-07-25
+INV00843,BusinessJet Bookings,Travel,49500,2023-06-06
+INV00844,FixIt Services,Maintenance,24000,2023-04-06
+INV00845,TransCargo Ltd,Logistics,21500,2023-09-27
+INV00846,PwC Advisory,Consulting,238500,2023-04-18
+INV00847,MaintenancePlus,Maintenance,11500,2024-07-04
+INV00848,AppStream Solutions,Software,131000,2024-09-25
+INV00849,QuickPrint Solutions,Printing,8000,2024-08-22
+INV00850,DevTools Corp,Software,80500,2024-02-07
+INV00851,FixIt Services,Maintenance,35500,2024-04-17
+INV00852,InfraTech Ltd,IT Equipment,63000,2023-02-01
+INV00853,StationeryWorld,Office Supplies,10000,2023-09-29
+INV00854,AppStream Solutions,Software,72000,2024-05-29
+INV00855,OfficeMax India,Office Supplies,53000,2024-05-13
+INV00856,DigitalEdge Systems,IT Equipment,71500,2023-08-09
+INV00857,OfficeMax India,Office Supplies,10000,2023-04-21
+INV00858,GraphicsPro India,Printing,8000,2024-11-01
+INV00859,SupplyChain Depot,Office Supplies,7500,2023-06-30
+INV00860,CloudServices Ltd,Software,90500,2023-02-15
+INV00861,CloudHardware Inc,IT Equipment,75000,2024-02-26
+INV00862,FastFreight Services,Logistics,20000,2024-03-25
+INV00863,AppStream Solutions,Software,48500,2024-03-22
+INV00864,TechSupplies Co,IT Equipment,126000,2024-01-03
+INV00865,GreenClean Services,Maintenance,13500,2023-06-02
+INV00866,McKinley Partners,Consulting,157500,2023-03-06
+INV00867,DocuCenter,Printing,16500,2024-05-14
+INV00868,SupplyChain Depot,Office Supplies,21000,2023-03-28
+INV00869,CloudServices Ltd,Software,93000,2023-01-17
+INV00870,FacilityPro,Maintenance,15500,2024-07-04
+INV00871,TransCargo Ltd,Logistics,47500,2024-09-09
+INV00872,OfficeMax India,Office Supplies,13000,2024-09-27
+INV00873,BrandBoost Agency,Marketing,91500,2024-11-01
+INV00874,InfraTech Ltd,IT Equipment,38000,2024-04-19
+INV00875,TechSupplies Co,IT Equipment,233000,2024-08-23
+INV00876,QuickPrint Solutions,Printing,22500,2024-09-19
+INV00877,StationeryWorld,Office Supplies,5000,2023-10-31
+INV00878,FlyRight Travels,Travel,30500,2024-12-13
+INV00879,FastFreight Services,Logistics,28000,2024-10-21
+INV00880,SwiftMove Logistics,Logistics,24500,2024-10-25
+INV00881,InfraTech Ltd,IT Equipment,33000,2023-06-05
+INV00882,CargoLink India,Logistics,19500,2024-09-25
+INV00883,DeskEssentials,Office Supplies,13000,2024-08-21
+INV00884,CorporateTravel India,Travel,32000,2023-06-18
+INV00885,LogiTrans Pvt,Logistics,29500,2024-04-10
+INV00886,DocuCenter,Printing,8500,2024-12-14
+INV00887,StationeryWorld,Office Supplies,30500,2023-04-20
+INV00888,SecureIT Solutions,IT Equipment,73500,2024-09-06
+INV00889,TechSupplies Co,IT Equipment,58500,2024-12-21
+INV00890,FixIt Services,Maintenance,16000,2023-07-21
+INV00891,LogiTrans Pvt,Logistics,23500,2023-03-24
+INV00892,CargoLink India,Logistics,60000,2024-05-22
+INV00893,NetGear Distributors,IT Equipment,143500,2023-03-29
+INV00894,Deloitte India,Consulting,106500,2024-04-10
+INV00895,LicenseHub,Software,101000,2024-05-14
+INV00896,FixIt Services,Maintenance,12000,2023-01-06
+INV00897,SupplyChain Depot,Office Supplies,14000,2024-11-26
+INV00898,AdWorld Media,Marketing,110500,2024-05-17
+INV00899,FixIt Services,Maintenance,7500,2024-08-27
+INV00900,McKinley Partners,Consulting,910000,2024-10-08
+INV00901,BuildCare Solutions,Maintenance,15500,2023-02-18
+INV00902,DeskEssentials,Office Supplies,10000,2023-10-18
+INV00903,CompuWorld India,IT Equipment,40500,2023-10-13
+INV00904,PremiumTech Solutions,IT Equipment,201000,2024-01-18
+INV00905,NetServices Provider,Utilities,21000,2024-02-09
+INV00906,StationeryWorld,Office Supplies,6500,2023-07-28
+INV00907,StrategyFirst Consulting,Consulting,145000,2023-04-14
+INV00908,LogiTrans Pvt,Logistics,28500,2023-01-23
+INV00909,BrandBoost Agency,Marketing,89000,2024-12-02
+INV00910,LogiTrans Pvt,Logistics,19000,2023-01-10
+INV00911,LogiTrans Pvt,Logistics,48000,2023-06-04
+INV00912,SecureIT Solutions,IT Equipment,42500,2023-07-07
+INV00913,GraphicsPro India,Printing,5500,2023-12-19
+INV00914,PrintHub,Printing,5000,2023-10-02
+INV00915,PaperPlus Co,Office Supplies,32500,2023-03-31
+INV00916,FastFreight Services,Logistics,38000,2024-02-22
+INV00917,QuickPrint Solutions,Printing,9500,2023-07-03
+INV00918,StationeryWorld,Office Supplies,6000,2024-08-03
+INV00919,FastFreight Services,Logistics,30500,2023-02-01
+INV00920,SwiftMove Logistics,Logistics,61500,2024-01-26
+INV00921,FixIt Services,Maintenance,18000,2024-08-15
+INV00922,QuickPrint Solutions,Printing,12000,2024-10-29
+INV00923,TransCargo Ltd,Logistics,34500,2024-10-23
+INV00924,SupplyChain Depot,Office Supplies,16000,2023-06-10
+INV00925,StationeryWorld,Office Supplies,11000,2024-10-18
+INV00926,OfficeMax India,Office Supplies,16000,2023-03-09
+INV00927,AquaSupply Corp,Utilities,32500,2024-03-04
+INV00928,LogiTrans Pvt,Logistics,38000,2023-06-02
+INV00929,SecureIT Solutions,IT Equipment,138000,2024-04-17
+INV00930,BuildCare Solutions,Maintenance,5000,2024-01-03
+INV00931,InfraTech Ltd,IT Equipment,70000,2023-01-13
+INV00932,DigitalEdge Systems,IT Equipment,42000,2024-01-26
+INV00933,GreenClean Services,Maintenance,18000,2024-11-28
+INV00934,TeleConnect Ltd,Utilities,19000,2023-02-24
+INV00935,AquaSupply Corp,Utilities,15000,2023-02-03
+INV00936,CloudHardware Inc,IT Equipment,46000,2024-04-19
+INV00937,BuildCare Solutions,Maintenance,5500,2024-01-26
+INV00938,FlyRight Travels,Travel,25000,2024-12-06
+INV00939,AppStream Solutions,Software,40000,2023-09-12
+INV00940,PwC Advisory,Consulting,235000,2024-06-28
+INV00941,GreenClean Services,Maintenance,17500,2024-03-06
+INV00942,FixIt Services,Maintenance,122000,2023-08-25
+INV00943,OfficeMax India,Office Supplies,27000,2023-11-01
+INV00944,TechSupplies Co,IT Equipment,49500,2023-07-06
+INV00945,CompuWorld India,IT Equipment,78000,2024-10-07
+INV00946,LogiTrans Pvt,Logistics,20000,2024-10-30
+INV00947,CodeCraft Software,Software,62500,2023-06-06
+INV00948,LuxuryTravel Corp,Travel,104000,2024-10-18
+INV00949,CargoLink India,Logistics,73500,2024-10-13
+INV00950,SupplyChain Depot,Office Supplies,9000,2023-01-13
+INV00951,SecureIT Solutions,IT Equipment,75000,2023-05-12
+INV00952,GreenClean Services,Maintenance,20500,2023-10-25
+INV00953,SwiftMove Logistics,Logistics,35000,2024-05-16
+INV00954,PaperPlus Co,Office Supplies,6000,2023-08-12
+INV00955,MaintenancePlus,Maintenance,20000,2024-06-11
+INV00956,BrandBoost Agency,Marketing,557000,2023-10-23
+INV00957,FlyRight Travels,Travel,26000,2023-07-12
+INV00958,DevTools Corp,Software,57500,2023-05-05
+INV00959,NetGear Distributors,IT Equipment,45500,2024-07-06
+INV00960,CorporateTravel India,Travel,41000,2024-04-04
+INV00961,AquaSupply Corp,Utilities,35500,2024-05-01
+INV00962,SupplyChain Depot,Office Supplies,6500,2024-02-15
+INV00963,DeskEssentials,Office Supplies,12500,2024-02-14
+INV00964,LicenseHub,Software,83500,2024-04-10
+INV00965,PaperPlus Co,Office Supplies,12000,2023-09-29
+INV00966,BrandBoost Agency,Marketing,32500,2024-09-19
+INV00967,TechSupplies Co,IT Equipment,46500,2024-06-14
+INV00968,FastFreight Services,Logistics,27000,2023-08-20
+INV00969,CompuWorld India,IT Equipment,16500,2024-01-02
+INV00970,StrategyFirst Consulting,Consulting,113000,2024-03-01
+INV00971,TechSupplies Co,IT Equipment,53000,2023-11-13
+INV00972,TechSupplies Co,IT Equipment,83500,2023-03-31
+INV00973,SecureIT Solutions,IT Equipment,121500,2024-10-02
+INV00974,DocuCenter,Printing,10500,2024-11-25
+INV00975,TransCargo Ltd,Logistics,30000,2023-06-15
+INV00976,TransCargo Ltd,Logistics,32500,2023-01-03
+INV00977,GreenClean Services,Maintenance,20000,2024-09-05
+INV00978,BizAdvisors LLP,Consulting,163000,2023-11-23
+INV00979,AppStream Solutions,Software,95500,2024-07-11
+INV00980,BusinessJet Bookings,Travel,102500,2023-10-30
+INV00981,AquaSupply Corp,Utilities,37500,2024-09-25
+INV00982,CargoLink India,Logistics,11500,2023-12-28
+INV00983,AppStream Solutions,Software,39500,2023-12-07
+INV00984,ByteForce Tech,IT Equipment,73500,2023-09-22
+INV00985,PaperPlus Co,Office Supplies,10000,2024-09-30
+INV00986,BusinessJet Bookings,Travel,38500,2023-02-10
+INV00987,FastFreight Services,Logistics,15000,2024-04-30
+INV00988,FlyRight Travels,Travel,32500,2024-10-15
+INV00989,LogiTrans Pvt,Logistics,125000,2024-06-03
+INV00990,CargoLink India,Logistics,35000,2024-05-29
+INV00991,SupplyChain Depot,Office Supplies,11500,2023-12-18
+INV00992,StationeryWorld,Office Supplies,15500,2024-05-15
+INV00993,SecureIT Solutions,IT Equipment,55500,2024-01-23
+INV00994,PremiumTech Solutions,IT Equipment,186000,2024-06-14
+INV00995,ByteForce Tech,IT Equipment,51000,2023-02-15
+INV00996,AppStream Solutions,Software,82000,2024-12-20
+INV00997,EliteConsult Partners,Consulting,409000,2023-10-06
+INV00998,FacilityPro,Maintenance,23000,2024-12-27
+INV00999,SupplyChain Depot,Office Supplies,14000,2024-09-02
+INV01000,CorporateTravel India,Travel,49000,2023-08-22
+INV01001,PaperPlus Co,Office Supplies,14500,2023-11-06
+INV01002,GraphicsPro India,Printing,13500,2023-11-21
+INV01003,CompuWorld India,IT Equipment,55000,2024-06-14
+INV01004,BrandBoost Agency,Marketing,52500,2023-06-13
+INV01005,MaintenancePlus,Maintenance,16000,2023-01-08
+INV01006,FixIt Services,Maintenance,16500,2023-03-29
+INV01007,InfraTech Ltd,IT Equipment,64000,2023-11-24
+INV01008,TransCargo Ltd,Logistics,41000,2023-04-03
+INV01009,BusinessJet Bookings,Travel,93500,2024-08-02
+INV01010,OfficeMax India,Office Supplies,10500,2024-01-30
+INV01011,FacilityPro,Maintenance,9500,2024-12-04
+INV01012,CargoLink India,Logistics,39000,2024-11-08
+INV01013,TripEase Services,Travel,106000,2023-01-27
+INV01014,DeskEssentials,Office Supplies,13000,2024-11-01
+INV01015,PremiumTech Solutions,IT Equipment,223000,2024-02-28
+INV01016,TransCargo Ltd,Logistics,73500,2024-12-13
+INV01017,EliteConsult Partners,Consulting,479000,2023-10-06
+INV01018,PrintHub,Printing,10500,2024-03-04
+INV01019,CodeCraft Software,Software,85500,2023-02-08
+INV01020,PremiumTech Solutions,IT Equipment,250000,2023-07-23
+INV01021,BrandBoost Agency,Marketing,66000,2022-12-30
+INV01022,BuildCare Solutions,Maintenance,16000,2024-09-30
+INV01023,TripEase Services,Travel,61000,2024-10-08
+INV01024,FlyRight Travels,Travel,138000,2024-07-25
+INV01025,SwiftMove Logistics,Logistics,27500,2023-03-10
+INV01026,OfficeMax India,Office Supplies,8000,2023-09-04
+INV01027,SecureIT Solutions,IT Equipment,46500,2024-02-15
+INV01028,GraphicsPro India,Printing,8000,2023-03-31
+INV01029,CompuWorld India,IT Equipment,138000,2023-01-22
+INV01030,PowerGrid Services,Utilities,43000,2023-10-23
+INV01031,FixIt Services,Maintenance,22000,2023-07-20
+INV01032,AppStream Solutions,Software,76500,2024-10-03
+INV01033,BrandBoost Agency,Marketing,95500,2024-04-25
+INV01034,BusinessJet Bookings,Travel,53000,2023-06-16
+INV01035,AdWorld Media,Marketing,83000,2024-11-05
+INV01036,StationeryWorld,Office Supplies,5500,2023-06-07
+INV01037,SwiftMove Logistics,Logistics,74500,2023-05-16
+INV01038,StationeryWorld,Office Supplies,22500,2024-01-08
+INV01039,SwiftMove Logistics,Logistics,41500,2023-03-23
+INV01040,TripEase Services,Travel,61000,2024-10-08
+INV01041,BusinessJet Bookings,Travel,38500,2024-09-25
+INV01042,AppStream Solutions,Software,83000,2023-04-13
+INV01043,EliteConsult Partners,Consulting,532000,2024-12-20
+INV01044,FastFreight Services,Logistics,31000,2023-03-03
+INV01045,FacilityPro,Maintenance,29000,2023-09-08
+INV01046,PrintHub,Printing,24000,2024-08-12
+INV01047,GraphicsPro India,Printing,18000,2023-04-13
+INV01048,CodeCraft Software,Software,108000,2023-11-21
+INV01049,QuickPrint Solutions,Printing,4000,2024-03-09
+INV01050,FacilityPro,Maintenance,12000,2023-03-01
+INV01051,EliteConsult Partners,Consulting,511000,2024-06-07
+INV01052,CreativeEdge Studios,Marketing,109000,2024-01-12
+INV01053,BusinessJet Bookings,Travel,52000,2023-12-23
+INV01054,OfficeMax India,Office Supplies,8500,2024-07-19
+INV01055,PrintHub,Printing,4000,2023-08-29
+INV01056,LogiTrans Pvt,Logistics,48000,2024-11-25
+INV01057,FixIt Services,Maintenance,20500,2024-04-12
+INV01058,CargoLink India,Logistics,33500,2023-10-10
+INV01059,GreenClean Services,Maintenance,16500,2023-10-20
+INV01060,LogiTrans Pvt,Logistics,24000,2024-08-21
+INV01061,AppStream Solutions,Software,57500,2024-11-07
+INV01062,FixIt Services,Maintenance,12000,2024-01-04
+INV01063,GreenClean Services,Maintenance,18500,2023-05-30
+INV01064,GreenClean Services,Maintenance,14000,2023-10-12
+INV01065,DigitalEdge Systems,IT Equipment,58500,2024-01-24
+INV01066,CompuWorld India,IT Equipment,49500,2023-09-27
+INV01067,PaperPlus Co,Office Supplies,21000,2024-08-06
+INV01068,CargoLink India,Logistics,30500,2023-02-13
+INV01069,BuildCare Solutions,Maintenance,11000,2024-02-16
+INV01070,PrintHub,Printing,13000,2024-07-22
+INV01071,CorporateTravel India,Travel,40500,2023-11-24
+INV01072,EliteConsult Partners,Consulting,618000,2024-07-08
+INV01073,BuildCare Solutions,Maintenance,10000,2023-06-24
+INV01074,CorporateTravel India,Travel,28500,2023-02-15
+INV01075,DeskEssentials,Office Supplies,13000,2024-02-09
+INV01076,DeskEssentials,Office Supplies,9500,2024-12-05
+INV01077,FixIt Services,Maintenance,37500,2023-11-10
+INV01078,BrandBoost Agency,Marketing,407000,2023-07-11
+INV01079,AdWorld Media,Marketing,80500,2023-12-01
+INV01080,FastFreight Services,Logistics,54500,2023-07-10
+INV01081,CorporateTravel India,Travel,29500,2024-12-25
+INV01082,TechSupplies Co,IT Equipment,49500,2024-10-07
+INV01083,OfficeMax India,Office Supplies,13000,2023-10-12
+INV01084,FixIt Services,Maintenance,22500,2024-12-04
+INV01085,TeleConnect Ltd,Utilities,68500,2023-10-31
+INV01086,DeskEssentials,Office Supplies,10000,2023-08-15
+INV01087,DeskEssentials,Office Supplies,11500,2024-11-14
+INV01088,CargoLink India,Logistics,32000,2024-08-13
+INV01089,TechSupplies Co,IT Equipment,37000,2024-02-16
+INV01090,BrandBoost Agency,Marketing,101500,2023-11-13
+INV01091,TripEase Services,Travel,106000,2024-05-31
+INV01092,DigitalEdge Systems,IT Equipment,149000,2024-05-10
+INV01093,TransCargo Ltd,Logistics,47500,2024-01-08
+INV01094,FlyRight Travels,Travel,41000,2023-12-19
+INV01095,CloudServices Ltd,Software,115500,2023-12-28
+INV01096,TechSupplies Co,IT Equipment,65500,2024-09-13
+INV01097,GraphicsPro India,Printing,7000,2024-10-15
+INV01098,LogiTrans Pvt,Logistics,19000,2024-12-09
+INV01099,DevTools Corp,Software,91000,2023-06-22
+INV01100,DeskEssentials,Office Supplies,28000,2023-05-31
+INV01101,LogiTrans Pvt,Logistics,26000,2023-10-04
+INV01102,LogiTrans Pvt,Logistics,39500,2023-07-14
+INV01103,OfficeMax India,Office Supplies,16500,2023-01-16
+INV01104,DocuCenter,Printing,4500,2024-05-08
+INV01105,GraphicsPro India,Printing,5500,2023-03-21
+INV01106,CloudServices Ltd,Software,93500,2024-12-16
+INV01107,QuickPrint Solutions,Printing,10000,2023-01-31
+INV01108,CreativeEdge Studios,Marketing,99000,2024-07-05
+INV01109,CodeCraft Software,Software,66500,2023-07-12
+INV01110,TransCargo Ltd,Logistics,24000,2023-02-10
+INV01111,PwC Advisory,Consulting,135000,2024-09-27
+INV01112,TransCargo Ltd,Logistics,15500,2023-09-22
+INV01113,FixIt Services,Maintenance,6000,2024-01-10
+INV01114,DocuCenter,Printing,11000,2023-06-01
+INV01115,StrategyFirst Consulting,Consulting,377500,2023-10-18
+INV01116,SaaSPro India,Software,87500,2023-09-29
+INV01117,SupplyChain Depot,Office Supplies,9000,2023-03-17
+INV01118,LicenseHub,Software,106000,2024-10-23
+INV01119,TransCargo Ltd,Logistics,21000,2023-09-04
+INV01120,CargoLink India,Logistics,30500,2024-10-22
+INV01121,FlyRight Travels,Travel,41500,2023-11-01
+INV01122,NetServices Provider,Utilities,18000,2023-01-06
+INV01123,PaperPlus Co,Office Supplies,12000,2023-05-19
+INV01124,LogiTrans Pvt,Logistics,20500,2024-09-12
+INV01125,AppStream Solutions,Software,163000,2024-11-29
+INV01126,TeleConnect Ltd,Utilities,172000,2023-10-30
+INV01127,LogiTrans Pvt,Logistics,30000,2023-02-13
+INV01128,SaaSPro India,Software,79000,2023-11-17
+INV01129,CompuWorld India,IT Equipment,61500,2023-06-16
+INV01130,FixIt Services,Maintenance,33500,2023-08-09
+INV01131,Deloitte India,Consulting,169000,2024-03-27
+INV01132,CorporateTravel India,Travel,23000,2023-06-16
+INV01133,DigitalEdge Systems,IT Equipment,68500,2024-06-12
+INV01134,OfficeMax India,Office Supplies,9500,2023-01-27
+INV01135,TransCargo Ltd,Logistics,18500,2024-11-21
+INV01136,SupplyChain Depot,Office Supplies,25500,2024-04-09
+INV01137,NetGear Distributors,IT Equipment,65000,2023-02-08
+INV01138,SecureIT Solutions,IT Equipment,44500,2023-02-24
+INV01139,CargoLink India,Logistics,30000,2023-05-17
+INV01140,GraphicsPro India,Printing,3500,2023-09-27
+INV01141,FastFreight Services,Logistics,42000,2024-10-25
+INV01142,PaperPlus Co,Office Supplies,8500,2023-04-14
+INV01143,LuxuryTravel Corp,Travel,152000,2024-06-19
+INV01144,AquaSupply Corp,Utilities,49500,2023-09-26
+INV01145,InfraTech Ltd,IT Equipment,64500,2024-01-26
+INV01146,DigitalReach Marketing,Marketing,58000,2024-06-13
+INV01147,BusinessJet Bookings,Travel,13500,2024-02-18
+INV01148,OfficeMax India,Office Supplies,19500,2023-10-27
+INV01149,ByteForce Tech,IT Equipment,33500,2024-11-08
+INV01150,AdWorld Media,Marketing,65500,2024-05-29
+INV01151,BusinessJet Bookings,Travel,68000,2023-06-12
+INV01152,DigitalEdge Systems,IT Equipment,50500,2024-12-05
+INV01153,PaperPlus Co,Office Supplies,15000,2023-08-14
+INV01154,CorporateTravel India,Travel,39000,2024-10-24
+INV01155,DeskEssentials,Office Supplies,12500,2024-02-09
+INV01156,DeskEssentials,Office Supplies,12000,2023-01-27
+INV01157,QuickPrint Solutions,Printing,6500,2024-11-28
+INV01158,DeskEssentials,Office Supplies,10000,2024-08-07
+INV01159,TripEase Services,Travel,21000,2024-08-23
+INV01160,BizAdvisors LLP,Consulting,141500,2024-11-04
+INV01161,AdWorld Media,Marketing,40500,2024-08-09
+INV01162,FastFreight Services,Logistics,25000,2024-01-26
+INV01163,GraphicsPro India,Printing,7500,2023-01-05
+INV01164,LicenseHub,Software,53500,2024-03-22
+INV01165,CloudServices Ltd,Software,49000,2023-01-13
+INV01166,GraphicsPro India,Printing,4500,2023-11-24
+INV01167,SwiftMove Logistics,Logistics,38500,2023-12-11
+INV01168,TransCargo Ltd,Logistics,21000,2024-07-17
+INV01169,PaperPlus Co,Office Supplies,11000,2024-07-11
+INV01170,MaintenancePlus,Maintenance,25500,2024-06-14
+INV01171,MaintenancePlus,Maintenance,23000,2023-02-08
+INV01172,PaperPlus Co,Office Supplies,12000,2023-07-24
+INV01173,LogiTrans Pvt,Logistics,76500,2024-12-06
+INV01174,McKinley Partners,Consulting,206000,2023-10-18
+INV01175,PrintHub,Printing,12500,2023-04-06
+INV01176,NetServices Provider,Utilities,16000,2023-10-04
+INV01177,Deloitte India,Consulting,130000,2024-04-13
+INV01178,LogiTrans Pvt,Logistics,74000,2024-03-29
+INV01179,SupplyChain Depot,Office Supplies,29000,2023-03-06
+INV01180,CloudHardware Inc,IT Equipment,96500,2024-12-24
+INV01181,PrintHub,Printing,17000,2024-04-08
+INV01182,DevTools Corp,Software,43000,2023-08-18
+INV01183,DevTools Corp,Software,76000,2024-03-21
+INV01184,GraphicsPro India,Printing,7000,2024-10-01
+INV01185,GreenClean Services,Maintenance,13000,2024-07-10
+INV01186,QuickPrint Solutions,Printing,6000,2023-10-05
+INV01187,FastFreight Services,Logistics,24500,2023-05-04
+INV01188,FastFreight Services,Logistics,18000,2024-04-12
+INV01189,InfraTech Ltd,IT Equipment,42000,2023-11-15
+INV01190,CodeCraft Software,Software,25000,2024-01-25
+INV01191,FastFreight Services,Logistics,45500,2023-09-12
+INV01192,StationeryWorld,Office Supplies,32000,2023-12-19
+INV01193,FixIt Services,Maintenance,14500,2024-02-26
+INV01194,BrandBoost Agency,Marketing,81000,2024-03-22
+INV01195,Deloitte India,Consulting,84500,2024-07-31
+INV01196,OfficeMax India,Office Supplies,15500,2023-08-11
+INV01197,DigitalEdge Systems,IT Equipment,59500,2024-05-07
+INV01198,DigitalEdge Systems,IT Equipment,74000,2023-12-26
+INV01199,FastFreight Services,Logistics,14000,2023-08-27
+INV01200,QuickPrint Solutions,Printing,9500,2023-02-24
+INV01201,DeskEssentials,Office Supplies,11000,2024-09-25
+INV01202,CorporateTravel India,Travel,113500,2023-05-09
+INV01203,GraphicsPro India,Printing,4000,2023-12-08
+INV01204,SupplyChain Depot,Office Supplies,11000,2024-12-20
+INV01205,PwC Advisory,Consulting,98500,2024-12-05
+INV01206,TripEase Services,Travel,29500,2023-04-14
+INV01207,OfficeMax India,Office Supplies,15000,2024-11-22
+INV01208,FacilityPro,Maintenance,16000,2023-05-16
+INV01209,AdWorld Media,Marketing,20000,2024-05-03
+INV01210,PaperPlus Co,Office Supplies,11500,2024-11-27
+INV01211,DeskEssentials,Office Supplies,14000,2024-10-04
+INV01212,DevTools Corp,Software,88000,2024-11-13
+INV01213,DigitalEdge Systems,IT Equipment,44500,2024-12-13
+INV01214,StationeryWorld,Office Supplies,26000,2023-04-29
+INV01215,Deloitte India,Consulting,160000,2023-10-06
+INV01216,SecureIT Solutions,IT Equipment,72000,2023-03-18
+INV01217,CargoLink India,Logistics,16000,2024-03-26
+INV01218,CreativeEdge Studios,Marketing,91000,2023-03-03
+INV01219,CompuWorld India,IT Equipment,46000,2024-02-23
+INV01220,CargoLink India,Logistics,11500,2023-12-30
+INV01221,GreenClean Services,Maintenance,43000,2024-05-08
+INV01222,SwiftMove Logistics,Logistics,22500,2024-03-29
+INV01223,QuickPrint Solutions,Printing,8500,2023-12-12
+INV01224,DigitalReach Marketing,Marketing,82000,2024-12-13
+INV01225,CorporateTravel India,Travel,25000,2023-06-30
+INV01226,GraphicsPro India,Printing,4500,2024-11-03
+INV01227,ByteForce Tech,IT Equipment,64000,2024-05-31
+INV01228,StationeryWorld,Office Supplies,8500,2023-01-02
+INV01229,CorporateTravel India,Travel,23500,2023-01-01
+INV01230,SwiftMove Logistics,Logistics,61500,2024-01-26
+INV01231,BuildCare Solutions,Maintenance,29000,2024-07-29
+INV01232,PrintHub,Printing,2000,2023-04-19
+INV01233,PowerGrid Services,Utilities,38500,2023-12-01
+INV01234,SupplyChain Depot,Office Supplies,14000,2024-09-13
+INV01235,SwiftMove Logistics,Logistics,32000,2023-12-08
+INV01236,GraphicsPro India,Printing,7500,2024-06-14
+INV01237,CorporateTravel India,Travel,33000,2024-06-27
+INV01238,GreenClean Services,Maintenance,37500,2023-07-14
+INV01239,DocuCenter,Printing,8500,2024-07-03
+INV01240,TechSupplies Co,IT Equipment,65000,2023-11-17
+INV01241,AquaSupply Corp,Utilities,66500,2024-09-09
+INV01242,OfficeMax India,Office Supplies,7000,2023-12-08
+INV01243,FastFreight Services,Logistics,78000,2024-08-13
+INV01244,CargoLink India,Logistics,35500,2024-03-07
+INV01245,LogiTrans Pvt,Logistics,33500,2024-10-08
+INV01246,CargoLink India,Logistics,30500,2023-12-29
+INV01247,CargoLink India,Logistics,26500,2024-10-28
+INV01248,BusinessJet Bookings,Travel,45000,2024-03-08
+INV01249,DigitalEdge Systems,IT Equipment,56500,2023-03-30
+INV01250,PaperPlus Co,Office Supplies,29500,2024-10-14
+INV01251,TripEase Services,Travel,50500,2023-02-20
+INV01252,PaperPlus Co,Office Supplies,21500,2023-09-25
+INV01253,BusinessJet Bookings,Travel,51500,2023-03-10
+INV01254,DigitalReach Marketing,Marketing,215000,2024-03-29
+INV01255,FastFreight Services,Logistics,27000,2023-08-20
+INV01256,FacilityPro,Maintenance,24000,2024-07-23
+INV01257,InfraTech Ltd,IT Equipment,56000,2024-09-24
+INV01258,LogiTrans Pvt,Logistics,47500,2024-09-06
+INV01259,SwiftMove Logistics,Logistics,14000,2023-04-07
+INV01260,FacilityPro,Maintenance,19500,2024-11-14
+INV01261,DigitalReach Marketing,Marketing,155500,2024-11-19
+INV01262,BusinessJet Bookings,Travel,34000,2023-05-24
+INV01263,GraphicsPro India,Printing,4500,2024-10-31
+INV01264,BrandBoost Agency,Marketing,39500,2023-11-22
+INV01265,CodeCraft Software,Software,74000,2023-06-08
+INV01266,TripEase Services,Travel,18000,2024-07-31
+INV01267,LicenseHub,Software,66000,2024-06-19
+INV01268,QuickPrint Solutions,Printing,5500,2024-11-28
+INV01269,MaintenancePlus,Maintenance,15500,2023-12-06
+INV01270,FixIt Services,Maintenance,9500,2023-04-19
+INV01271,BrandBoost Agency,Marketing,177500,2024-12-13
+INV01272,CompuWorld India,IT Equipment,101500,2024-04-05
+INV01273,LicenseHub,Software,59500,2023-03-28
+INV01274,CargoLink India,Logistics,41000,2024-06-28
+INV01275,TeleConnect Ltd,Utilities,27500,2023-01-27
+INV01276,EliteConsult Partners,Consulting,509000,2023-01-20
+INV01277,Deloitte India,Consulting,198500,2023-05-03
+INV01278,FlyRight Travels,Travel,38000,2024-12-13
+INV01279,AdWorld Media,Marketing,51000,2024-01-12
+INV01280,FlyRight Travels,Travel,17500,2024-09-20
+INV01281,SwiftMove Logistics,Logistics,25000,2023-12-29
+INV01282,PaperPlus Co,Office Supplies,12500,2023-12-13
+INV01283,NetServices Provider,Utilities,33000,2023-03-21
+INV01284,StationeryWorld,Office Supplies,5000,2024-03-25
+INV01285,SupplyChain Depot,Office Supplies,15500,2023-05-26
+INV01286,OfficeMax India,Office Supplies,7500,2024-08-21
+INV01287,CargoLink India,Logistics,28000,2023-09-21
+INV01288,DeskEssentials,Office Supplies,13500,2023-04-04
+INV01289,LogiTrans Pvt,Logistics,22500,2024-10-31
+INV01290,TechSupplies Co,IT Equipment,57000,2023-10-09
+INV01291,FastFreight Services,Logistics,43000,2023-08-30
+INV01292,TripEase Services,Travel,42500,2024-05-15
+INV01293,GreenClean Services,Maintenance,11500,2024-07-09
+INV01294,SaaSPro India,Software,453000,2023-11-23
+INV01295,CargoLink India,Logistics,25000,2024-07-18
+INV01296,GreenClean Services,Maintenance,8500,2024-07-17
+INV01297,PaperPlus Co,Office Supplies,13500,2024-08-05
+INV01298,BrandBoost Agency,Marketing,73500,2024-02-07
+INV01299,DeskEssentials,Office Supplies,22000,2024-07-31
+INV01300,BusinessJet Bookings,Travel,42500,2024-05-17
+INV01301,CodeCraft Software,Software,132000,2023-07-13
+INV01302,PaperPlus Co,Office Supplies,10500,2024-04-29
+INV01303,ByteForce Tech,IT Equipment,51000,2023-03-14
+INV01304,BuildCare Solutions,Maintenance,42500,2023-04-12
+INV01305,CloudServices Ltd,Software,90500,2023-02-16
+INV01306,FixIt Services,Maintenance,21000,2023-03-09
+INV01307,SupplyChain Depot,Office Supplies,5000,2023-07-28
+INV01308,DocuCenter,Printing,7500,2023-06-08
+INV01309,DeskEssentials,Office Supplies,16000,2024-10-31
+INV01310,GreenClean Services,Maintenance,14000,2023-10-11
+INV01311,FixIt Services,Maintenance,22000,2024-12-24
+INV01312,PrintHub,Printing,21000,2024-03-29
+INV01313,InfraTech Ltd,IT Equipment,90000,2024-07-17
+INV01314,QuickPrint Solutions,Printing,12000,2024-07-10
+INV01315,EliteConsult Partners,Consulting,625000,2023-11-16
+INV01316,LicenseHub,Software,78500,2024-04-24
+INV01317,MaintenancePlus,Maintenance,23500,2024-07-26
+INV01318,CloudServices Ltd,Software,80500,2023-01-10
+INV01319,FlyRight Travels,Travel,47500,2024-07-03
+INV01320,MaintenancePlus,Maintenance,91000,2024-08-09
+INV01321,LogiTrans Pvt,Logistics,29500,2023-01-09
+INV01322,CargoLink India,Logistics,23000,2024-08-09
+INV01323,AppStream Solutions,Software,84000,2023-07-31
+INV01324,CodeCraft Software,Software,115500,2024-09-27
+INV01325,StationeryWorld,Office Supplies,11000,2024-01-26
+INV01326,DeskEssentials,Office Supplies,11500,2024-08-21
+INV01327,PaperPlus Co,Office Supplies,8000,2023-12-08
+INV01328,BuildCare Solutions,Maintenance,15500,2024-07-26
+INV01329,DocuCenter,Printing,7500,2023-04-20
+INV01330,QuickPrint Solutions,Printing,8500,2023-07-09
+INV01331,AquaSupply Corp,Utilities,186000,2024-05-10
+INV01332,CorporateTravel India,Travel,88500,2023-10-14
+INV01333,PaperPlus Co,Office Supplies,11500,2024-12-05
+INV01334,SupplyChain Depot,Office Supplies,10500,2023-03-17
+INV01335,BrandBoost Agency,Marketing,160500,2024-04-04
+INV01336,MaintenancePlus,Maintenance,15500,2023-05-18
+INV01337,DeskEssentials,Office Supplies,9000,2024-01-12
+INV01338,DeskEssentials,Office Supplies,10500,2023-05-12
+INV01339,GreenClean Services,Maintenance,17500,2024-10-18
+INV01340,DocuCenter,Printing,11000,2023-12-20
+INV01341,LuxuryTravel Corp,Travel,109000,2024-10-07
+INV01342,FastFreight Services,Logistics,55500,2023-08-24
+INV01343,DeskEssentials,Office Supplies,11000,2024-03-09
+INV01344,CargoLink India,Logistics,42500,2024-05-03
+INV01345,TeleConnect Ltd,Utilities,46500,2023-03-31
+INV01346,CargoLink India,Logistics,38000,2023-04-04
+INV01347,SwiftMove Logistics,Logistics,34000,2023-07-01
+INV01348,FastFreight Services,Logistics,31000,2023-09-06
+INV01349,AppStream Solutions,Software,515000,2023-05-12
+INV01350,OfficeMax India,Office Supplies,11500,2023-09-29
+INV01351,GraphicsPro India,Printing,24500,2023-11-24
+INV01352,CloudServices Ltd,Software,61500,2024-02-13
+INV01353,PremiumTech Solutions,IT Equipment,275000,2023-01-22
+INV01354,DeskEssentials,Office Supplies,10000,2023-07-14
+INV01355,BizAdvisors LLP,Consulting,87000,2023-11-17
+INV01356,GreenClean Services,Maintenance,36500,2023-01-20
+INV01357,FastFreight Services,Logistics,32000,2023-01-17
+INV01358,BuildCare Solutions,Maintenance,28000,2024-12-23
+INV01359,CodeCraft Software,Software,175000,2024-01-21
+INV01360,FastFreight Services,Logistics,31500,2024-12-11
+INV01361,TripEase Services,Travel,29000,2024-10-15
+INV01362,LuxuryTravel Corp,Travel,101000,2023-04-07
+INV01363,StationeryWorld,Office Supplies,29500,2024-07-30
+INV01364,CreativeEdge Studios,Marketing,82000,2024-09-09
+INV01365,DocuCenter,Printing,8500,2024-08-21
+INV01366,FacilityPro,Maintenance,13500,2024-12-09
+INV01367,PrintHub,Printing,5500,2024-09-27
+INV01368,GraphicsPro India,Printing,8000,2024-09-27
+INV01369,TransCargo Ltd,Logistics,28000,2024-10-23
+INV01370,CorporateTravel India,Travel,29000,2024-06-23
+INV01371,NetGear Distributors,IT Equipment,43500,2023-05-10
+INV01372,BuildCare Solutions,Maintenance,20000,2023-12-08
+INV01373,SwiftMove Logistics,Logistics,26500,2023-04-07
+INV01374,PrintHub,Printing,7000,2023-09-13
+INV01375,TransCargo Ltd,Logistics,32000,2024-02-22
+INV01376,PaperPlus Co,Office Supplies,4000,2023-09-26
+INV01377,TeleConnect Ltd,Utilities,21500,2024-03-15
+INV01378,BrandBoost Agency,Marketing,85500,2023-11-30
+INV01379,TransCargo Ltd,Logistics,14000,2023-07-13
+INV01380,BusinessJet Bookings,Travel,34000,2024-12-18
+INV01381,CloudServices Ltd,Software,96000,2023-09-29
+INV01382,PowerGrid Services,Utilities,18000,2023-01-17
+INV01383,FastFreight Services,Logistics,12000,2023-10-02
+INV01384,SwiftMove Logistics,Logistics,41500,2024-05-10
+INV01385,LogiTrans Pvt,Logistics,44000,2023-02-14
+INV01386,PrintHub,Printing,12000,2023-01-27
+INV01387,StationeryWorld,Office Supplies,14000,2024-11-14
+INV01388,CloudServices Ltd,Software,105000,2024-11-08
+INV01389,MaintenancePlus,Maintenance,25000,2023-03-20
+INV01390,FacilityPro,Maintenance,16000,2024-04-15
+INV01391,PaperPlus Co,Office Supplies,6000,2024-03-29
+INV01392,AppStream Solutions,Software,82000,2024-04-05
+INV01393,LogiTrans Pvt,Logistics,37000,2023-05-26
+INV01394,DeskEssentials,Office Supplies,15500,2023-09-22
+INV01395,BrandBoost Agency,Marketing,77000,2024-09-09
+INV01396,BizAdvisors LLP,Consulting,227000,2024-08-09
+INV01397,CargoLink India,Logistics,37500,2023-12-26
+INV01398,ByteForce Tech,IT Equipment,55000,2024-09-03
+INV01399,OfficeMax India,Office Supplies,15000,2024-07-05
+INV01400,CodeCraft Software,Software,68000,2023-05-02
+INV01401,AdWorld Media,Marketing,75000,2023-05-22
+INV01402,FastFreight Services,Logistics,75000,2024-10-18
+INV01403,TransCargo Ltd,Logistics,32000,2023-08-02
+INV01404,BusinessJet Bookings,Travel,39500,2023-07-31
+INV01405,CodeCraft Software,Software,111500,2023-09-04
+INV01406,FastFreight Services,Logistics,29000,2023-08-04
+INV01407,BrandBoost Agency,Marketing,70500,2024-03-20
+INV01408,FlyRight Travels,Travel,40000,2023-01-09
+INV01409,LuxuryTravel Corp,Travel,164000,2023-10-13
+INV01410,CompuWorld India,IT Equipment,81500,2024-07-15
+INV01411,TripEase Services,Travel,35500,2024-01-12
+INV01412,QuickPrint Solutions,Printing,9500,2023-02-24
+INV01413,SaaSPro India,Software,47500,2023-09-09
+INV01414,ByteForce Tech,IT Equipment,91500,2023-07-17
+INV01415,DigitalReach Marketing,Marketing,52000,2024-05-15
+INV01416,DevTools Corp,Software,57500,2024-06-20
+INV01417,DevTools Corp,Software,34000,2023-09-12
+INV01418,GraphicsPro India,Printing,4500,2023-01-20
+INV01419,DeskEssentials,Office Supplies,16500,2023-12-15
+INV01420,CloudServices Ltd,Software,133500,2023-11-03
+INV01421,SecureIT Solutions,IT Equipment,95500,2024-03-29
+INV01422,StationeryWorld,Office Supplies,14000,2024-12-18
+INV01423,OfficeMax India,Office Supplies,8000,2023-12-05
+INV01424,LogiTrans Pvt,Logistics,21500,2023-12-26
+INV01425,CreativeEdge Studios,Marketing,80000,2023-04-07
+INV01426,OfficeMax India,Office Supplies,15500,2024-04-27
+INV01427,SaaSPro India,Software,50500,2023-01-01
+INV01428,CreativeEdge Studios,Marketing,72500,2023-09-27
+INV01429,InfraTech Ltd,IT Equipment,54500,2023-03-25
+INV01430,SupplyChain Depot,Office Supplies,12500,2023-06-06
+INV01431,OfficeMax India,Office Supplies,12500,2023-01-13
+INV01432,EliteConsult Partners,Consulting,499000,2024-11-01
+INV01433,CargoLink India,Logistics,44000,2024-07-26
+INV01434,CloudServices Ltd,Software,89500,2023-10-20
+INV01435,PowerGrid Services,Utilities,25000,2023-06-25
+INV01436,DeskEssentials,Office Supplies,5500,2024-05-12
+INV01437,AppStream Solutions,Software,132500,2023-01-12
+INV01438,NetServices Provider,Utilities,36000,2023-04-07
+INV01439,PwC Advisory,Consulting,137000,2024-07-31
+INV01440,FacilityPro,Maintenance,25500,2023-02-27
+INV01441,BrandBoost Agency,Marketing,23500,2023-05-02
+INV01442,DigitalReach Marketing,Marketing,115500,2024-11-20
+INV01443,DigitalEdge Systems,IT Equipment,27500,2024-04-01
+INV01444,SupplyChain Depot,Office Supplies,11000,2024-07-16
+INV01445,TripEase Services,Travel,82000,2023-12-13
+INV01446,FastFreight Services,Logistics,29500,2023-08-11
+INV01447,LicenseHub,Software,184000,2023-12-04
+INV01448,BrandBoost Agency,Marketing,88000,2024-01-26
+INV01449,SupplyChain Depot,Office Supplies,16000,2023-06-10
+INV01450,DeskEssentials,Office Supplies,24000,2024-01-14
+INV01451,SecureIT Solutions,IT Equipment,61500,2023-07-12
+INV01452,LuxuryTravel Corp,Travel,146000,2023-04-06
+INV01453,PaperPlus Co,Office Supplies,7500,2023-10-06
+INV01454,MaintenancePlus,Maintenance,17500,2024-12-22
+INV01455,FacilityPro,Maintenance,25000,2024-09-27
+INV01456,GraphicsPro India,Printing,14500,2023-07-13
+INV01457,PrintHub,Printing,8500,2023-08-04
+INV01458,TransCargo Ltd,Logistics,46000,2023-09-19
+INV01459,TripEase Services,Travel,38500,2024-11-20
+INV01460,BrandBoost Agency,Marketing,71500,2024-05-16
+INV01461,MaintenancePlus,Maintenance,15500,2024-08-29
+INV01462,LogiTrans Pvt,Logistics,26500,2023-06-09
+INV01463,OfficeMax India,Office Supplies,17000,2024-09-03
+INV01464,StationeryWorld,Office Supplies,23000,2024-03-20
+INV01465,StationeryWorld,Office Supplies,20500,2023-04-10
+INV01466,FixIt Services,Maintenance,28000,2023-12-06
+INV01467,CloudHardware Inc,IT Equipment,35500,2024-02-23
+INV01468,DevTools Corp,Software,81000,2024-10-10
+INV01469,FastFreight Services,Logistics,33000,2024-11-01
+INV01470,SecureIT Solutions,IT Equipment,63500,2024-08-07
+INV01471,CloudServices Ltd,Software,50000,2023-08-18
+INV01472,InfraTech Ltd,IT Equipment,32000,2023-08-04
+INV01473,OfficeMax India,Office Supplies,6500,2024-09-18
+INV01474,LogiTrans Pvt,Logistics,31000,2024-06-19
+INV01475,AppStream Solutions,Software,112000,2024-10-04
+INV01476,StationeryWorld,Office Supplies,12000,2023-09-02
+INV01477,PaperPlus Co,Office Supplies,6000,2023-10-20
+INV01478,TransCargo Ltd,Logistics,51500,2023-08-10
+INV01479,PowerGrid Services,Utilities,20000,2023-09-27
+INV01480,FacilityPro,Maintenance,10000,2024-09-15
+INV01481,FacilityPro,Maintenance,20500,2024-02-23
+INV01482,BusinessJet Bookings,Travel,112000,2024-11-20
+INV01483,CargoLink India,Logistics,19500,2023-01-11
+INV01484,BrandBoost Agency,Marketing,73500,2024-02-08
+INV01485,PaperPlus Co,Office Supplies,12000,2024-03-07
+INV01486,AppStream Solutions,Software,90500,2023-04-20
+INV01487,GreenClean Services,Maintenance,7500,2024-04-12
+INV01488,NetGear Distributors,IT Equipment,74500,2023-11-08
+INV01489,CloudServices Ltd,Software,92000,2024-12-03
+INV01490,TransCargo Ltd,Logistics,34500,2023-03-09
+INV01491,FacilityPro,Maintenance,17000,2023-07-28
+INV01492,BizAdvisors LLP,Consulting,178000,2023-04-14
+INV01493,SwiftMove Logistics,Logistics,18500,2024-12-06
+INV01494,FastFreight Services,Logistics,19500,2024-08-09
+INV01495,PaperPlus Co,Office Supplies,16500,2024-10-18
+INV01496,LuxuryTravel Corp,Travel,142000,2024-01-17
+INV01497,LogiTrans Pvt,Logistics,25500,2023-09-01
+INV01498,SupplyChain Depot,Office Supplies,7000,2024-09-19
+INV01499,StationeryWorld,Office Supplies,7500,2023-09-14
+INV01500,TeleConnect Ltd,Utilities,35500,2023-02-23
+INV01501,BrandBoost Agency,Marketing,55000,2024-12-19
+INV01502,LogiTrans Pvt,Logistics,14000,2024-12-02
+INV01503,FlyRight Travels,Travel,21000,2023-04-06
+INV01504,TransCargo Ltd,Logistics,30500,2024-02-15
+INV01505,DigitalEdge Systems,IT Equipment,108000,2024-10-31
+INV01506,QuickPrint Solutions,Printing,8000,2023-04-03
+INV01507,AquaSupply Corp,Utilities,19000,2024-05-04
+INV01508,SupplyChain Depot,Office Supplies,16500,2023-08-09
+INV01509,BrandBoost Agency,Marketing,92000,2024-01-26
+INV01510,OfficeMax India,Office Supplies,16000,2023-11-17
+INV01511,QuickPrint Solutions,Printing,7500,2023-06-21
+INV01512,CorporateTravel India,Travel,31000,2023-11-04
+INV01513,BusinessJet Bookings,Travel,17500,2023-03-03
+INV01514,PremiumTech Solutions,IT Equipment,182000,2023-02-06
+INV01515,BusinessJet Bookings,Travel,46500,2024-07-19
+INV01516,InfraTech Ltd,IT Equipment,67000,2023-05-18
+INV01517,SupplyChain Depot,Office Supplies,16000,2024-01-22
+INV01518,DigitalEdge Systems,IT Equipment,43000,2023-08-04
+INV01519,DocuCenter,Printing,11500,2023-12-26
+INV01520,FlyRight Travels,Travel,16000,2023-06-29
+INV01521,SupplyChain Depot,Office Supplies,16500,2023-08-09
+INV01522,FlyRight Travels,Travel,104000,2024-03-29
+INV01523,AppStream Solutions,Software,104500,2023-07-10
+INV01524,EliteConsult Partners,Consulting,606000,2023-11-28
+INV01525,PaperPlus Co,Office Supplies,4500,2024-04-26
+INV01526,EliteConsult Partners,Consulting,420000,2023-03-17
+INV01527,FastFreight Services,Logistics,35000,2023-03-28
+INV01528,PrintHub,Printing,15000,2023-04-14
+INV01529,PaperPlus Co,Office Supplies,29000,2024-01-18
+INV01530,LogiTrans Pvt,Logistics,14000,2024-07-22
+INV01531,StrategyFirst Consulting,Consulting,170500,2023-01-20
+INV01532,StationeryWorld,Office Supplies,32500,2024-10-15
+INV01533,TeleConnect Ltd,Utilities,22500,2024-01-18
+INV01534,PremiumTech Solutions,IT Equipment,183000,2024-06-21
+INV01535,TransCargo Ltd,Logistics,30500,2024-05-25
+INV01536,TransCargo Ltd,Logistics,22500,2023-06-26
+INV01537,BusinessJet Bookings,Travel,19500,2024-01-09
+INV01538,BusinessJet Bookings,Travel,97500,2024-01-10
+INV01539,LogiTrans Pvt,Logistics,26500,2024-06-27
+INV01540,StrategyFirst Consulting,Consulting,111500,2023-05-23
+INV01541,LogiTrans Pvt,Logistics,42500,2024-10-29
+INV01542,FastFreight Services,Logistics,39000,2024-01-31
+INV01543,TechSupplies Co,IT Equipment,46500,2024-08-07
+INV01544,BrandBoost Agency,Marketing,84500,2024-05-08
+INV01545,SwiftMove Logistics,Logistics,28500,2024-12-31
+INV01546,OfficeMax India,Office Supplies,11500,2024-12-27
+INV01547,SupplyChain Depot,Office Supplies,7500,2024-03-20
+INV01548,FixIt Services,Maintenance,44000,2023-06-19
+INV01549,PaperPlus Co,Office Supplies,24000,2023-09-12
+INV01550,PremiumTech Solutions,IT Equipment,217000,2023-11-03
+INV01551,StrategyFirst Consulting,Consulting,91500,2024-11-04
+INV01552,DeskEssentials,Office Supplies,28500,2024-08-02
+INV01553,PaperPlus Co,Office Supplies,11000,2024-05-24
+INV01554,PaperPlus Co,Office Supplies,11000,2024-02-02
+INV01555,NetGear Distributors,IT Equipment,42500,2023-01-06
+INV01556,InfraTech Ltd,IT Equipment,47000,2023-08-25
+INV01557,GraphicsPro India,Printing,8500,2024-11-22
+INV01558,PaperPlus Co,Office Supplies,15500,2023-11-08
+INV01559,ByteForce Tech,IT Equipment,47000,2024-10-18
+INV01560,FlyRight Travels,Travel,43000,2023-01-24
+INV01561,DeskEssentials,Office Supplies,12000,2023-09-12
+INV01562,CorporateTravel India,Travel,74000,2023-12-27
+INV01563,InfraTech Ltd,IT Equipment,71500,2024-04-05
+INV01564,NetGear Distributors,IT Equipment,55500,2024-06-28
+INV01565,FastFreight Services,Logistics,25500,2024-08-12
+INV01566,DeskEssentials,Office Supplies,16000,2024-06-07
+INV01567,Deloitte India,Consulting,186500,2024-05-03
+INV01568,SecureIT Solutions,IT Equipment,60000,2023-11-11
+INV01569,CodeCraft Software,Software,84500,2023-03-23
+INV01570,CorporateTravel India,Travel,46500,2024-06-26
+INV01571,SaaSPro India,Software,67000,2023-05-22
+INV01572,FixIt Services,Maintenance,18500,2023-09-14
+INV01573,BusinessJet Bookings,Travel,47000,2024-11-06
+INV01574,FacilityPro,Maintenance,36500,2024-08-05
+INV01575,BizAdvisors LLP,Consulting,149500,2023-05-12
+INV01576,GreenClean Services,Maintenance,21000,2023-07-01
+INV01577,NetGear Distributors,IT Equipment,57000,2023-05-10
+INV01578,LogiTrans Pvt,Logistics,15000,2023-12-13
+INV01579,PowerGrid Services,Utilities,28000,2023-12-06
+INV01580,BuildCare Solutions,Maintenance,25000,2023-04-13
+INV01581,DeskEssentials,Office Supplies,13500,2023-02-07
+INV01582,ByteForce Tech,IT Equipment,41000,2023-03-31
+INV01583,TeleConnect Ltd,Utilities,13000,2023-06-30
+INV01584,GraphicsPro India,Printing,8000,2023-08-10
+INV01585,PaperPlus Co,Office Supplies,23000,2023-06-14
+INV01586,DocuCenter,Printing,6500,2024-09-06
+INV01587,OfficeMax India,Office Supplies,14000,2024-08-16
+INV01588,CloudHardware Inc,IT Equipment,88500,2024-10-19
+INV01589,FastFreight Services,Logistics,31000,2023-04-20
+INV01590,Deloitte India,Consulting,150000,2024-07-11
+INV01591,CargoLink India,Logistics,13500,2023-04-03
+INV01592,DevTools Corp,Software,84500,2024-10-02
+INV01593,GraphicsPro India,Printing,9500,2023-06-23
+INV01594,LogiTrans Pvt,Logistics,30500,2023-11-30
+INV01595,SwiftMove Logistics,Logistics,32000,2023-07-04
+INV01596,CreativeEdge Studios,Marketing,85000,2023-09-25
+INV01597,FixIt Services,Maintenance,21000,2024-12-19
+INV01598,SupplyChain Depot,Office Supplies,12000,2023-02-22
+INV01599,FlyRight Travels,Travel,35500,2024-06-13
+INV01600,PaperPlus Co,Office Supplies,14000,2024-12-24
+INV01601,AquaSupply Corp,Utilities,37500,2024-10-10
+INV01602,FlyRight Travels,Travel,29500,2023-11-10
+INV01603,PrintHub,Printing,5500,2023-10-17
+INV01604,QuickPrint Solutions,Printing,9500,2024-08-02
+INV01605,OfficeMax India,Office Supplies,33000,2023-10-02
+INV01606,LogiTrans Pvt,Logistics,41500,2023-12-01
+INV01607,DigitalEdge Systems,IT Equipment,63000,2024-09-20
+INV01608,OfficeMax India,Office Supplies,14000,2023-04-29
+INV01609,FixIt Services,Maintenance,20000,2023-07-21
+INV01610,AquaSupply Corp,Utilities,28000,2024-03-08
+INV01611,TransCargo Ltd,Logistics,41000,2023-03-24
+INV01612,StationeryWorld,Office Supplies,34500,2023-10-23
+INV01613,TransCargo Ltd,Logistics,18000,2023-09-08
+INV01614,CreativeEdge Studios,Marketing,203500,2024-10-23
+INV01615,QuickPrint Solutions,Printing,3000,2024-12-10
+INV01616,DigitalReach Marketing,Marketing,68500,2024-04-10
+INV01617,FlyRight Travels,Travel,36000,2023-12-21
+INV01618,LicenseHub,Software,108500,2023-08-26
+INV01619,LogiTrans Pvt,Logistics,39000,2023-08-03
+INV01620,DocuCenter,Printing,18000,2024-05-07
+INV01621,FacilityPro,Maintenance,9500,2024-02-24
+INV01622,NetGear Distributors,IT Equipment,53000,2023-03-24
+INV01623,CreativeEdge Studios,Marketing,75500,2024-10-03
+INV01624,DocuCenter,Printing,8500,2024-03-14
+INV01625,PaperPlus Co,Office Supplies,28000,2023-05-05
+INV01626,CargoLink India,Logistics,38500,2024-05-24
+INV01627,GraphicsPro India,Printing,10000,2024-07-12
+INV01628,QuickPrint Solutions,Printing,5000,2024-08-08
+INV01629,SupplyChain Depot,Office Supplies,8500,2023-04-01
+INV01630,LogiTrans Pvt,Logistics,36500,2024-04-10
+INV01631,CreativeEdge Studios,Marketing,450000,2024-12-04
+INV01632,DocuCenter,Printing,6000,2024-03-08
+INV01633,FixIt Services,Maintenance,43000,2024-02-12
+INV01634,LuxuryTravel Corp,Travel,143000,2024-09-23
+INV01635,GreenClean Services,Maintenance,5500,2023-10-31
+INV01636,GreenClean Services,Maintenance,17000,2023-11-04
+INV01637,OfficeMax India,Office Supplies,13500,2023-04-28
+INV01638,OfficeMax India,Office Supplies,29500,2023-04-10
+INV01639,CorporateTravel India,Travel,21000,2023-06-26
+INV01640,OfficeMax India,Office Supplies,14000,2024-05-05
+INV01641,ByteForce Tech,IT Equipment,41500,2024-04-09
+INV01642,QuickPrint Solutions,Printing,11500,2023-01-09
+INV01643,InfraTech Ltd,IT Equipment,69500,2024-10-11
+INV01644,CargoLink India,Logistics,39000,2024-12-05
+INV01645,ByteForce Tech,IT Equipment,29500,2024-12-03
+INV01646,LogiTrans Pvt,Logistics,12500,2024-03-28
+INV01647,FastFreight Services,Logistics,22500,2024-01-22
+INV01648,NetServices Provider,Utilities,55500,2023-10-09
+INV01649,SwiftMove Logistics,Logistics,93000,2023-11-27
+INV01650,SaaSPro India,Software,72000,2024-10-04
+INV01651,PaperPlus Co,Office Supplies,10500,2024-08-09
+INV01652,TeleConnect Ltd,Utilities,27500,2023-01-27
+INV01653,CompuWorld India,IT Equipment,55500,2023-05-01
+INV01654,SupplyChain Depot,Office Supplies,26000,2023-05-12
+INV01655,LuxuryTravel Corp,Travel,142000,2023-08-25
+INV01656,FixIt Services,Maintenance,14000,2023-01-24
+INV01657,PrintHub,Printing,10500,2024-12-13
+INV01658,TransCargo Ltd,Logistics,34500,2023-07-20
+INV01659,PaperPlus Co,Office Supplies,12500,2023-12-13
+INV01660,CargoLink India,Logistics,32500,2023-03-16
+INV01661,CloudServices Ltd,Software,81500,2024-10-02
+INV01662,GreenClean Services,Maintenance,32500,2023-11-01
+INV01663,LogiTrans Pvt,Logistics,26500,2024-08-16
+INV01664,CargoLink India,Logistics,28000,2024-09-12
+INV01665,StationeryWorld,Office Supplies,6000,2023-10-30
+INV01666,PrintHub,Printing,12000,2024-12-06
+INV01667,FastFreight Services,Logistics,24000,2024-03-15
+INV01668,SaaSPro India,Software,60500,2024-05-10
+INV01669,ByteForce Tech,IT Equipment,42000,2023-04-27
+INV01670,TeleConnect Ltd,Utilities,21500,2023-09-25
+INV01671,FlyRight Travels,Travel,92500,2024-07-29
+INV01672,StationeryWorld,Office Supplies,27000,2024-09-26
+INV01673,SaaSPro India,Software,189000,2024-12-13
+INV01674,CorporateTravel India,Travel,104000,2023-06-02
+INV01675,CloudServices Ltd,Software,92000,2024-03-14
+INV01676,LicenseHub,Software,124000,2023-12-22
+INV01677,SupplyChain Depot,Office Supplies,8500,2023-05-10
+INV01678,StationeryWorld,Office Supplies,11000,2023-05-17
+INV01679,OfficeMax India,Office Supplies,3000,2024-01-22
+INV01680,StationeryWorld,Office Supplies,10500,2023-03-22
+INV01681,BizAdvisors LLP,Consulting,161000,2024-10-12
+INV01682,BusinessJet Bookings,Travel,50500,2024-01-15
+INV01683,QuickPrint Solutions,Printing,6500,2023-02-16
+INV01684,PrintHub,Printing,7000,2024-04-11
+INV01685,StationeryWorld,Office Supplies,6500,2023-07-28
+INV01686,CloudHardware Inc,IT Equipment,78000,2024-02-16
+INV01687,GraphicsPro India,Printing,10000,2024-04-01
+INV01688,LuxuryTravel Corp,Travel,162000,2023-04-21
+INV01689,SwiftMove Logistics,Logistics,31500,2023-02-27
+INV01690,SaaSPro India,Software,59500,2024-12-27
+INV01691,TransCargo Ltd,Logistics,69000,2024-03-01
+INV01692,PrintHub,Printing,8500,2023-08-22
+INV01693,GraphicsPro India,Printing,7000,2023-07-11
+INV01694,QuickPrint Solutions,Printing,7000,2023-07-07
+INV01695,TripEase Services,Travel,98000,2024-11-02
+INV01696,PrintHub,Printing,14000,2024-05-02
+INV01697,CompuWorld India,IT Equipment,41000,2023-04-14
+INV01698,OfficeMax India,Office Supplies,31500,2023-11-20
+INV01699,MaintenancePlus,Maintenance,14500,2023-11-23
+INV01700,TechSupplies Co,IT Equipment,68500,2023-10-20
+INV01701,BusinessJet Bookings,Travel,27500,2023-04-10
+INV01702,TechSupplies Co,IT Equipment,48000,2023-05-09
+INV01703,TechSupplies Co,IT Equipment,48500,2023-03-03
+INV01704,TransCargo Ltd,Logistics,44500,2024-11-19
+INV01705,TripEase Services,Travel,69500,2023-09-01
+INV01706,PaperPlus Co,Office Supplies,8000,2023-07-21
+INV01707,SupplyChain Depot,Office Supplies,13000,2023-12-14
+INV01708,FacilityPro,Maintenance,11000,2023-02-27
+INV01709,FixIt Services,Maintenance,13000,2024-09-25
+INV01710,SaaSPro India,Software,122500,2024-02-15
+INV01711,BrandBoost Agency,Marketing,48500,2023-04-27
+INV01712,SupplyChain Depot,Office Supplies,80000,2023-04-30
+INV01713,SupplyChain Depot,Office Supplies,12000,2023-02-22
+INV01714,GraphicsPro India,Printing,9000,2023-11-28
+INV01715,MaintenancePlus,Maintenance,34500,2024-09-02
+INV01716,DeskEssentials,Office Supplies,9500,2023-04-25
+INV01717,TransCargo Ltd,Logistics,16500,2023-08-11
+INV01718,EliteConsult Partners,Consulting,425000,2024-08-23
+INV01719,PaperPlus Co,Office Supplies,12000,2024-07-23
+INV01720,CorporateTravel India,Travel,58500,2023-05-22
+INV01721,DeskEssentials,Office Supplies,30000,2024-07-16
+INV01722,GraphicsPro India,Printing,11000,2023-09-22
+INV01723,AdWorld Media,Marketing,194000,2024-04-19
+INV01724,DigitalReach Marketing,Marketing,60000,2024-11-29
+INV01725,SupplyChain Depot,Office Supplies,13500,2024-09-18
+INV01726,PrintHub,Printing,10500,2023-09-22
+INV01727,FlyRight Travels,Travel,70000,2023-03-03
+INV01728,DeskEssentials,Office Supplies,30500,2023-03-30
+INV01729,PrintHub,Printing,7500,2024-04-26
+INV01730,DigitalReach Marketing,Marketing,44000,2023-05-18
+INV01731,BizAdvisors LLP,Consulting,338500,2023-12-12
+INV01732,DocuCenter,Printing,9500,2024-06-24
+INV01733,QuickPrint Solutions,Printing,10000,2024-01-22
+INV01734,QuickPrint Solutions,Printing,9000,2023-08-11
+INV01735,FacilityPro,Maintenance,18500,2023-04-27
+INV01736,PaperPlus Co,Office Supplies,30000,2023-03-01
+INV01737,Deloitte India,Consulting,159000,2024-08-02
+INV01738,TripEase Services,Travel,78000,2024-01-02
+INV01739,MaintenancePlus,Maintenance,12500,2023-07-17
+INV01740,DevTools Corp,Software,93500,2024-03-02
+INV01741,SaaSPro India,Software,106500,2023-02-20
+INV01742,PowerGrid Services,Utilities,38000,2024-07-16
+INV01743,DigitalEdge Systems,IT Equipment,90000,2024-05-19
+INV01744,OfficeMax India,Office Supplies,9000,2023-07-31
+INV01745,PaperPlus Co,Office Supplies,13500,2023-06-21
+INV01746,PaperPlus Co,Office Supplies,25500,2024-09-19
+INV01747,PrintHub,Printing,19000,2024-09-10
+INV01748,DigitalEdge Systems,IT Equipment,30000,2023-12-01
+INV01749,SupplyChain Depot,Office Supplies,14000,2023-04-08
+INV01750,SaaSPro India,Software,81500,2023-08-15
+INV01751,PaperPlus Co,Office Supplies,11500,2023-03-19
+INV01752,DocuCenter,Printing,21000,2024-10-25
+INV01753,DevTools Corp,Software,109500,2023-10-30
+INV01754,AquaSupply Corp,Utilities,46500,2023-12-18
+INV01755,FastFreight Services,Logistics,72500,2024-05-02
+INV01756,PaperPlus Co,Office Supplies,13500,2024-07-19
+INV01757,QuickPrint Solutions,Printing,8500,2024-11-15
+INV01758,PrintHub,Printing,7000,2024-04-05
+INV01759,CargoLink India,Logistics,61500,2024-08-15
+INV01760,BizAdvisors LLP,Consulting,169500,2024-07-25
+INV01761,DevTools Corp,Software,551000,2024-12-20
+INV01762,CorporateTravel India,Travel,94000,2024-05-14
+INV01763,FlyRight Travels,Travel,69000,2024-01-26
+INV01764,CloudServices Ltd,Software,104000,2023-05-23
+INV01765,SupplyChain Depot,Office Supplies,11000,2023-02-08
+INV01766,DocuCenter,Printing,13500,2023-10-02
+INV01767,TripEase Services,Travel,98000,2024-10-31
+INV01768,TransCargo Ltd,Logistics,34000,2023-05-12
+INV01769,SwiftMove Logistics,Logistics,23000,2024-02-16
+INV01770,BuildCare Solutions,Maintenance,18500,2024-03-01
+INV01771,DeskEssentials,Office Supplies,12000,2023-11-13
+INV01772,FacilityPro,Maintenance,23500,2023-01-12
+INV01773,CompuWorld India,IT Equipment,53000,2024-05-18
+INV01774,StationeryWorld,Office Supplies,11500,2024-11-04
+INV01775,CloudHardware Inc,IT Equipment,73500,2024-08-23
+INV01776,DigitalEdge Systems,IT Equipment,90000,2024-12-20
+INV01777,StrategyFirst Consulting,Consulting,179000,2024-08-30
+INV01778,CompuWorld India,IT Equipment,41000,2024-02-23
+INV01779,DigitalEdge Systems,IT Equipment,129500,2024-10-08
+INV01780,ByteForce Tech,IT Equipment,145500,2024-09-01
+INV01781,CargoLink India,Logistics,20000,2024-01-17
+INV01782,ByteForce Tech,IT Equipment,55000,2024-05-28
+INV01783,SwiftMove Logistics,Logistics,28000,2024-12-12
+INV01784,EliteConsult Partners,Consulting,572000,2024-08-13
+INV01785,LogiTrans Pvt,Logistics,25000,2024-04-08
+INV01786,ByteForce Tech,IT Equipment,33000,2024-08-05
+INV01787,McKinley Partners,Consulting,249000,2024-11-16
+INV01788,CreativeEdge Studios,Marketing,55000,2024-05-14
+INV01789,PaperPlus Co,Office Supplies,14000,2024-07-04
+INV01790,CompuWorld India,IT Equipment,27000,2023-08-31
+INV01791,TripEase Services,Travel,84000,2023-11-24
+INV01792,PremiumTech Solutions,IT Equipment,250000,2024-02-10
+INV01793,TripEase Services,Travel,51000,2023-09-01
+INV01794,GreenClean Services,Maintenance,17000,2024-12-25
+INV01795,CloudHardware Inc,IT Equipment,106500,2023-06-09
+INV01796,ByteForce Tech,IT Equipment,91000,2024-07-30
+INV01797,GraphicsPro India,Printing,4500,2023-08-18
+INV01798,NetServices Provider,Utilities,12500,2024-11-09
+INV01799,PaperPlus Co,Office Supplies,13000,2023-07-25
+INV01800,StationeryWorld,Office Supplies,26500,2024-04-29
+INV01801,SwiftMove Logistics,Logistics,32500,2024-06-18
+INV01802,CloudServices Ltd,Software,87500,2024-08-29
+INV01803,LogiTrans Pvt,Logistics,27500,2024-04-15
+INV01804,FlyRight Travels,Travel,38000,2024-12-16
+INV01805,PaperPlus Co,Office Supplies,30000,2023-05-26
+INV01806,OfficeMax India,Office Supplies,12500,2023-04-12
+INV01807,GraphicsPro India,Printing,22500,2024-08-13
+INV01808,DocuCenter,Printing,20500,2023-08-11
+INV01809,DeskEssentials,Office Supplies,31000,2024-03-21
+INV01810,NetGear Distributors,IT Equipment,64000,2024-03-18
+INV01811,FacilityPro,Maintenance,13500,2024-02-26
+INV01812,FacilityPro,Maintenance,12000,2024-04-26
+INV01813,DigitalEdge Systems,IT Equipment,127000,2024-05-24
+INV01814,DeskEssentials,Office Supplies,11500,2023-12-27
+INV01815,StationeryWorld,Office Supplies,20500,2024-09-19
+INV01816,PrintHub,Printing,17000,2023-11-03
+INV01817,FastFreight Services,Logistics,27000,2024-12-05
+INV01818,FlyRight Travels,Travel,38500,2023-02-10
+INV01819,BizAdvisors LLP,Consulting,103500,2023-08-08
+INV01820,CargoLink India,Logistics,30500,2024-08-14
+INV01821,CargoLink India,Logistics,29500,2023-07-21
+INV01822,FacilityPro,Maintenance,16000,2024-06-28
+INV01823,GreenClean Services,Maintenance,23500,2024-07-02
+INV01824,DocuCenter,Printing,4000,2023-04-07
+INV01825,InfraTech Ltd,IT Equipment,62500,2023-05-19
+INV01826,NetServices Provider,Utilities,13500,2024-01-15
+INV01827,NetGear Distributors,IT Equipment,97500,2023-05-31
+INV01828,TransCargo Ltd,Logistics,29000,2023-06-08
+INV01829,DigitalReach Marketing,Marketing,95000,2024-05-02
+INV01830,CargoLink India,Logistics,25500,2024-11-26
+INV01831,DevTools Corp,Software,55500,2024-02-06
+INV01832,NetServices Provider,Utilities,13000,2023-10-09
+INV01833,MaintenancePlus,Maintenance,17500,2024-11-27
+INV01834,GreenClean Services,Maintenance,18000,2024-03-21
+INV01835,SwiftMove Logistics,Logistics,32500,2023-10-10
+INV01836,CorporateTravel India,Travel,40000,2024-08-12
+INV01837,DigitalEdge Systems,IT Equipment,70500,2024-09-05
+INV01838,SaaSPro India,Software,56500,2024-12-30
+INV01839,SecureIT Solutions,IT Equipment,35500,2023-03-29
+INV01840,QuickPrint Solutions,Printing,6000,2023-11-28
+INV01841,PaperPlus Co,Office Supplies,12500,2024-07-18
+INV01842,AdWorld Media,Marketing,52000,2023-09-08
+INV01843,GreenClean Services,Maintenance,15500,2024-02-20
+INV01844,DocuCenter,Printing,16500,2023-09-24
+INV01845,CorporateTravel India,Travel,20000,2024-01-15
+INV01846,DevTools Corp,Software,102000,2024-08-22
+INV01847,TransCargo Ltd,Logistics,27000,2024-08-19
+INV01848,OfficeMax India,Office Supplies,15500,2023-07-28
+INV01849,PrintHub,Printing,17500,2023-10-03
+INV01850,BuildCare Solutions,Maintenance,8000,2024-02-23
+INV01851,GraphicsPro India,Printing,4000,2023-02-22
+INV01852,PaperPlus Co,Office Supplies,7500,2023-05-19
+INV01853,BuildCare Solutions,Maintenance,22500,2024-05-17
+INV01854,TripEase Services,Travel,32500,2023-08-25
+INV01855,GreenClean Services,Maintenance,18500,2024-08-24
+INV01856,LogiTrans Pvt,Logistics,36000,2023-07-19
+INV01857,AquaSupply Corp,Utilities,30000,2024-05-10
+INV01858,TransCargo Ltd,Logistics,32000,2024-01-26
+INV01859,BusinessJet Bookings,Travel,30500,2023-03-17
+INV01860,LogiTrans Pvt,Logistics,35000,2023-11-10
+INV01861,TripEase Services,Travel,47500,2024-01-29
+INV01862,FastFreight Services,Logistics,37500,2023-03-20
+INV01863,LicenseHub,Software,104000,2024-05-17
+INV01864,OfficeMax India,Office Supplies,18500,2024-08-12
+INV01865,BrandBoost Agency,Marketing,102000,2024-08-07
+INV01866,DigitalEdge Systems,IT Equipment,41500,2023-11-24
+INV01867,MaintenancePlus,Maintenance,29000,2023-07-04
+INV01868,DevTools Corp,Software,84500,2023-06-02
+INV01869,FastFreight Services,Logistics,35500,2024-12-17
+INV01870,QuickPrint Solutions,Printing,7000,2024-04-10
+INV01871,StrategyFirst Consulting,Consulting,100000,2024-11-29
+INV01872,DocuCenter,Printing,11000,2023-06-01
+INV01873,StrategyFirst Consulting,Consulting,201000,2024-10-25
+INV01874,DeskEssentials,Office Supplies,18000,2023-07-18
+INV01875,LogiTrans Pvt,Logistics,27500,2023-09-25
+INV01876,PaperPlus Co,Office Supplies,15500,2023-09-29
+INV01877,InfraTech Ltd,IT Equipment,78500,2024-03-05
+INV01878,CargoLink India,Logistics,20000,2024-01-17
+INV01879,McKinley Partners,Consulting,178500,2023-05-08
+INV01880,DigitalEdge Systems,IT Equipment,55500,2024-08-12
+INV01881,GraphicsPro India,Printing,11000,2023-12-15
+INV01882,FixIt Services,Maintenance,14000,2024-12-01
+INV01883,McKinley Partners,Consulting,433000,2024-08-21
+INV01884,SwiftMove Logistics,Logistics,24000,2023-02-08
+INV01885,DocuCenter,Printing,6500,2024-02-05
+INV01886,GraphicsPro India,Printing,5500,2024-11-15
+INV01887,PrintHub,Printing,6000,2024-04-23
+INV01888,FlyRight Travels,Travel,36500,2023-12-22
+INV01889,QuickPrint Solutions,Printing,2500,2024-02-28
+INV01890,GraphicsPro India,Printing,8000,2024-10-03
+INV01891,StationeryWorld,Office Supplies,8500,2023-08-01
+INV01892,PrintHub,Printing,5000,2023-06-28
+INV01893,OfficeMax India,Office Supplies,10500,2024-01-05
+INV01894,PowerGrid Services,Utilities,23500,2023-10-12
+INV01895,TeleConnect Ltd,Utilities,75500,2023-05-10
+INV01896,CompuWorld India,IT Equipment,67500,2023-02-10
+INV01897,QuickPrint Solutions,Printing,8500,2023-01-31
+INV01898,TripEase Services,Travel,25500,2023-08-29
+INV01899,DigitalReach Marketing,Marketing,162000,2024-09-03
+INV01900,LicenseHub,Software,96000,2023-11-28
+INV01901,MaintenancePlus,Maintenance,12500,2024-03-28
+INV01902,FlyRight Travels,Travel,10500,2023-02-27
+INV01903,DevTools Corp,Software,93000,2024-01-29
+INV01904,BizAdvisors LLP,Consulting,190000,2023-01-13
+INV01905,DeskEssentials,Office Supplies,8000,2024-11-05
+INV01906,PaperPlus Co,Office Supplies,28000,2023-11-30
+INV01907,BuildCare Solutions,Maintenance,15500,2023-02-18
+INV01908,LicenseHub,Software,119000,2023-01-06
+INV01909,QuickPrint Solutions,Printing,4000,2023-05-23
+INV01910,LicenseHub,Software,175500,2023-08-16
+INV01911,GreenClean Services,Maintenance,22500,2024-07-30
+INV01912,CargoLink India,Logistics,23500,2024-04-26
+INV01913,AppStream Solutions,Software,97500,2023-01-02
+INV01914,DeskEssentials,Office Supplies,11500,2024-09-11
+INV01915,PaperPlus Co,Office Supplies,11500,2024-02-26
+INV01916,DigitalReach Marketing,Marketing,52000,2024-12-10
+INV01917,DocuCenter,Printing,9000,2023-09-12
+INV01918,PwC Advisory,Consulting,109500,2023-03-21
+INV01919,StationeryWorld,Office Supplies,5500,2024-09-05
+INV01920,OfficeMax India,Office Supplies,12500,2024-10-08
+INV01921,MaintenancePlus,Maintenance,10000,2024-11-06
+INV01922,SupplyChain Depot,Office Supplies,23000,2023-01-14
+INV01923,CreativeEdge Studios,Marketing,168500,2023-06-19
+INV01924,SaaSPro India,Software,89000,2024-12-09
+INV01925,AquaSupply Corp,Utilities,21000,2023-10-09
+INV01926,DigitalReach Marketing,Marketing,73500,2023-02-03
+INV01927,CreativeEdge Studios,Marketing,58000,2024-08-16
+INV01928,DeskEssentials,Office Supplies,10500,2024-01-19
+INV01929,DevTools Corp,Software,55000,2023-07-17
+INV01930,PowerGrid Services,Utilities,57000,2023-04-28
+INV01931,CreativeEdge Studios,Marketing,79500,2024-02-09
+INV01932,InfraTech Ltd,IT Equipment,50500,2024-10-04
+INV01933,ByteForce Tech,IT Equipment,147000,2023-08-07
+INV01934,FixIt Services,Maintenance,8500,2024-02-15
+INV01935,PaperPlus Co,Office Supplies,16500,2024-10-29
+INV01936,QuickPrint Solutions,Printing,11500,2023-06-09
+INV01937,Deloitte India,Consulting,125000,2024-03-15
+INV01938,DeskEssentials,Office Supplies,22000,2024-10-21
+INV01939,PrintHub,Printing,8500,2024-12-24
+INV01940,LicenseHub,Software,88500,2023-05-05
+INV01941,Deloitte India,Consulting,139000,2023-07-12
+INV01942,FastFreight Services,Logistics,54500,2023-07-10
+INV01943,BuildCare Solutions,Maintenance,10500,2023-07-24
+INV01944,AppStream Solutions,Software,112500,2023-06-08
+INV01945,SupplyChain Depot,Office Supplies,12000,2024-03-22
+INV01946,TripEase Services,Travel,6500,2023-08-23
+INV01947,SupplyChain Depot,Office Supplies,9500,2023-12-08
+INV01948,BusinessJet Bookings,Travel,35000,2023-10-11
+INV01949,NetServices Provider,Utilities,14500,2023-09-14
+INV01950,SwiftMove Logistics,Logistics,35500,2023-09-22
+INV01951,CloudServices Ltd,Software,80000,2024-01-29
+INV01952,CreativeEdge Studios,Marketing,104000,2023-01-06
+INV01953,QuickPrint Solutions,Printing,9500,2024-12-09
+INV01954,CloudHardware Inc,IT Equipment,60000,2023-01-04
+INV01955,DevTools Corp,Software,80500,2024-04-05
+INV01956,BusinessJet Bookings,Travel,35000,2024-07-17
+INV01957,TripEase Services,Travel,39000,2024-07-19
+INV01958,AppStream Solutions,Software,93000,2024-05-31
+INV01959,FacilityPro,Maintenance,30500,2023-07-07
+INV01960,FacilityPro,Maintenance,10500,2023-06-01
+INV01961,FacilityPro,Maintenance,5000,2023-01-23
+INV01962,StationeryWorld,Office Supplies,29000,2023-05-10
+INV01963,GraphicsPro India,Printing,13500,2023-02-27
+INV01964,InfraTech Ltd,IT Equipment,42000,2024-05-29
+INV01965,PrintHub,Printing,6000,2024-06-14
+INV01966,LicenseHub,Software,75000,2023-06-22
+INV01967,SwiftMove Logistics,Logistics,25500,2023-02-05
+INV01968,GraphicsPro India,Printing,6000,2023-02-25
+INV01969,BuildCare Solutions,Maintenance,11500,2024-11-28
+INV01970,SwiftMove Logistics,Logistics,52000,2024-01-25
+INV01971,DeskEssentials,Office Supplies,24000,2023-05-30
+INV01972,FlyRight Travels,Travel,20000,2024-01-15
+INV01973,BrandBoost Agency,Marketing,67000,2024-10-11
+INV01974,SupplyChain Depot,Office Supplies,28000,2024-09-02
+INV01975,ByteForce Tech,IT Equipment,91500,2023-03-15
+INV01976,LicenseHub,Software,104000,2024-05-27
+INV01977,TransCargo Ltd,Logistics,22000,2024-01-12
+INV01978,DeskEssentials,Office Supplies,8500,2024-07-02
+INV01979,OfficeMax India,Office Supplies,17000,2024-03-15
+INV01980,FixIt Services,Maintenance,27000,2023-05-19
+INV01981,SaaSPro India,Software,103500,2024-02-22
+INV01982,CorporateTravel India,Travel,27500,2024-01-22
+INV01983,TransCargo Ltd,Logistics,26500,2024-04-08
+INV01984,PaperPlus Co,Office Supplies,12500,2024-07-26
+INV01985,SaaSPro India,Software,146500,2023-01-06
+INV01986,TripEase Services,Travel,28500,2023-03-18
+INV01987,DeskEssentials,Office Supplies,12500,2023-02-03
+INV01988,PaperPlus Co,Office Supplies,10500,2023-01-11
+INV01989,MaintenancePlus,Maintenance,24500,2023-03-09
+INV01990,SecureIT Solutions,IT Equipment,49000,2024-12-09
+INV01991,LogiTrans Pvt,Logistics,37000,2023-06-06
+INV01992,SupplyChain Depot,Office Supplies,14500,2024-02-19
+INV01993,StationeryWorld,Office Supplies,12500,2023-09-08
+INV01994,CodeCraft Software,Software,103000,2024-06-14
+INV01995,PrintHub,Printing,4500,2024-03-14
+INV01996,FacilityPro,Maintenance,13500,2024-12-02
+INV01997,GraphicsPro India,Printing,6000,2024-11-14
+INV01998,GreenClean Services,Maintenance,11500,2024-07-03
+INV01999,PaperPlus Co,Office Supplies,17500,2024-01-24
+INV02000,PowerGrid Services,Utilities,23000,2024-01-22
+INV02001,StationeryWorld,Office Supplies,7500,2023-03-10
+INV02002,StationeryWorld,Office Supplies,17000,2023-04-26
+INV02003,DigitalEdge Systems,IT Equipment,42500,2024-10-18
+INV02004,StationeryWorld,Office Supplies,25000,2023-07-14
+INV02005,StationeryWorld,Office Supplies,4500,2023-04-06
+INV02006,NetGear Distributors,IT Equipment,76000,2024-03-05
+INV02007,MaintenancePlus,Maintenance,10000,2023-08-21
+INV02008,PwC Advisory,Consulting,176000,2024-01-14
+INV02009,CloudHardware Inc,IT Equipment,38500,2024-01-25
+INV02010,FacilityPro,Maintenance,18500,2024-06-21
+INV02011,PaperPlus Co,Office Supplies,19000,2024-06-08
+INV02012,FlyRight Travels,Travel,92500,2024-06-03
+INV02013,CloudHardware Inc,IT Equipment,48500,2023-01-13
+INV02014,CloudServices Ltd,Software,185500,2024-01-22
+INV02015,CargoLink India,Logistics,24000,2024-01-19
+INV02016,OfficeMax India,Office Supplies,11000,2023-05-25
+INV02017,FacilityPro,Maintenance,14000,2024-03-22
+INV02018,FacilityPro,Maintenance,13500,2023-05-15
+INV02019,SecureIT Solutions,IT Equipment,128500,2024-06-17
+INV02020,MaintenancePlus,Maintenance,24000,2024-03-07
+INV02021,AdWorld Media,Marketing,51000,2024-05-15
+INV02022,CreativeEdge Studios,Marketing,83000,2024-05-24
+INV02023,TransCargo Ltd,Logistics,26000,2024-10-31
+INV02024,TransCargo Ltd,Logistics,21500,2023-09-21
+INV02025,FlyRight Travels,Travel,37500,2023-02-08
+INV02026,PrintHub,Printing,5500,2023-12-05
+INV02027,OfficeMax India,Office Supplies,13000,2023-02-24
+INV02028,DocuCenter,Printing,10500,2023-06-09
+INV02029,StationeryWorld,Office Supplies,17000,2023-07-01
+INV02030,Deloitte India,Consulting,167000,2023-02-28
+INV02031,FixIt Services,Maintenance,15000,2023-09-05
+INV02032,DeskEssentials,Office Supplies,14000,2023-03-08
+INV02033,LogiTrans Pvt,Logistics,24000,2024-03-05
+INV02034,BrandBoost Agency,Marketing,77000,2023-03-15
+INV02035,PrintHub,Printing,14500,2024-01-10
+INV02036,BizAdvisors LLP,Consulting,156500,2023-06-16
+INV02037,CompuWorld India,IT Equipment,53000,2023-05-09
+INV02038,GreenClean Services,Maintenance,36500,2024-11-08
+INV02039,ByteForce Tech,IT Equipment,60500,2024-09-01
+INV02040,LicenseHub,Software,71000,2024-10-10
+INV02041,DocuCenter,Printing,10000,2024-01-19
+INV02042,CargoLink India,Logistics,26000,2024-10-22
+INV02043,FastFreight Services,Logistics,33000,2023-11-23
+INV02044,SwiftMove Logistics,Logistics,40500,2024-04-10
+INV02045,FacilityPro,Maintenance,18000,2023-10-25
+INV02046,CompuWorld India,IT Equipment,128500,2024-06-15
+INV02047,BuildCare Solutions,Maintenance,19500,2024-09-26
+INV02048,CloudServices Ltd,Software,104000,2024-06-14
+INV02049,AquaSupply Corp,Utilities,22000,2024-06-05
+INV02050,AquaSupply Corp,Utilities,19000,2024-05-04
+INV02051,TransCargo Ltd,Logistics,32500,2024-04-15
+INV02052,FlyRight Travels,Travel,30500,2024-01-08
+INV02053,SwiftMove Logistics,Logistics,70500,2024-12-13
+INV02054,OfficeMax India,Office Supplies,6500,2024-11-25
+INV02055,LuxuryTravel Corp,Travel,153000,2023-10-19
+INV02056,InfraTech Ltd,IT Equipment,44500,2023-10-02
+INV02057,SupplyChain Depot,Office Supplies,16500,2024-09-19
+INV02058,FixIt Services,Maintenance,21500,2024-09-20
+INV02059,SecureIT Solutions,IT Equipment,101000,2023-04-24
+INV02060,LogiTrans Pvt,Logistics,26000,2023-12-19
+INV02061,CompuWorld India,IT Equipment,141000,2024-05-26
+INV02062,TransCargo Ltd,Logistics,28000,2023-02-02
+INV02063,DevTools Corp,Software,111500,2023-10-18
+INV02064,FastFreight Services,Logistics,49000,2023-09-23
+INV02065,StationeryWorld,Office Supplies,18000,2023-04-07
+INV02066,QuickPrint Solutions,Printing,6000,2024-03-29
+INV02067,StrategyFirst Consulting,Consulting,146000,2024-10-11
+INV02068,GreenClean Services,Maintenance,26500,2024-02-08
+INV02069,FlyRight Travels,Travel,51000,2023-12-12
+INV02070,DeskEssentials,Office Supplies,11500,2024-07-31
+INV02071,ByteForce Tech,IT Equipment,69500,2024-05-10
+INV02072,DeskEssentials,Office Supplies,6000,2024-10-09
+INV02073,AdWorld Media,Marketing,84500,2023-11-10
+INV02074,FastFreight Services,Logistics,39000,2024-11-12
+INV02075,DigitalReach Marketing,Marketing,101000,2023-04-18
+INV02076,MaintenancePlus,Maintenance,16500,2023-08-18
+INV02077,SwiftMove Logistics,Logistics,33000,2023-03-24
+INV02078,SecureIT Solutions,IT Equipment,77000,2023-03-24
+INV02079,MaintenancePlus,Maintenance,11500,2023-11-03
+INV02080,CodeCraft Software,Software,92000,2024-10-01
+INV02081,GreenClean Services,Maintenance,6000,2024-11-08
+INV02082,FacilityPro,Maintenance,9000,2024-10-15
+INV02083,BuildCare Solutions,Maintenance,22000,2024-01-24
+INV02084,CloudHardware Inc,IT Equipment,145000,2023-04-24
+INV02085,FastFreight Services,Logistics,29000,2023-08-04
+INV02086,OfficeMax India,Office Supplies,12500,2024-06-14
+INV02087,DeskEssentials,Office Supplies,12000,2023-06-15
+INV02088,FacilityPro,Maintenance,25500,2023-02-27
+INV02089,InfraTech Ltd,IT Equipment,40000,2023-10-24
+INV02090,SupplyChain Depot,Office Supplies,7000,2023-11-01
+INV02091,PaperPlus Co,Office Supplies,7000,2023-06-29
+INV02092,FastFreight Services,Logistics,28000,2023-09-20
+INV02093,PowerGrid Services,Utilities,20500,2023-06-13
+INV02094,PwC Advisory,Consulting,98500,2024-12-05
+INV02095,DigitalReach Marketing,Marketing,58000,2023-06-28
+INV02096,QuickPrint Solutions,Printing,12000,2023-07-17
+INV02097,TransCargo Ltd,Logistics,32000,2023-06-13
+INV02098,FastFreight Services,Logistics,26000,2023-11-06
+INV02099,BrandBoost Agency,Marketing,117500,2023-04-17
+INV02100,SaaSPro India,Software,106000,2023-06-23
+INV02101,TeleConnect Ltd,Utilities,78000,2024-01-02
+INV02102,CargoLink India,Logistics,43500,2024-05-24
+INV02103,SaaSPro India,Software,44000,2023-10-05
+INV02104,AppStream Solutions,Software,86500,2024-01-03
+INV02105,LogiTrans Pvt,Logistics,23500,2023-06-12
+INV02106,McKinley Partners,Consulting,163000,2024-08-09
+INV02107,CorporateTravel India,Travel,6500,2023-09-13
+INV02108,BusinessJet Bookings,Travel,35000,2024-08-26
+INV02109,FlyRight Travels,Travel,20000,2024-10-16
+INV02110,OfficeMax India,Office Supplies,6000,2023-06-07
+INV02111,CompuWorld India,IT Equipment,53500,2024-12-13
+INV02112,GraphicsPro India,Printing,35000,2024-08-07
+INV02113,DeskEssentials,Office Supplies,13500,2023-02-07
+INV02114,BuildCare Solutions,Maintenance,91000,2024-03-28
+INV02115,MaintenancePlus,Maintenance,27000,2024-11-17
+INV02116,FastFreight Services,Logistics,41000,2024-06-24
+INV02117,TransCargo Ltd,Logistics,19000,2024-02-29
+INV02118,OfficeMax India,Office Supplies,28000,2024-09-06
+INV02119,SwiftMove Logistics,Logistics,24500,2023-08-08
+INV02120,OfficeMax India,Office Supplies,12000,2024-10-25
+INV02121,SwiftMove Logistics,Logistics,78500,2023-11-17
+INV02122,CreativeEdge Studios,Marketing,60000,2024-08-09
+INV02123,SwiftMove Logistics,Logistics,26000,2024-07-11
+INV02124,PrintHub,Printing,8000,2024-01-09
+INV02125,StationeryWorld,Office Supplies,12500,2023-01-20
+INV02126,StationeryWorld,Office Supplies,23000,2023-09-01
+INV02127,StationeryWorld,Office Supplies,16500,2023-01-27
+INV02128,CompuWorld India,IT Equipment,91500,2024-11-06
+INV02129,StationeryWorld,Office Supplies,5500,2023-11-27
+INV02130,StationeryWorld,Office Supplies,26500,2024-04-12
+INV02131,StationeryWorld,Office Supplies,26000,2023-04-26
+INV02132,GreenClean Services,Maintenance,12000,2024-02-07
+INV02133,FastFreight Services,Logistics,25500,2024-10-30
+INV02134,StationeryWorld,Office Supplies,17000,2024-05-18
+INV02135,NetGear Distributors,IT Equipment,17500,2024-05-24
+INV02136,SupplyChain Depot,Office Supplies,29500,2024-06-14
+INV02137,AdWorld Media,Marketing,120500,2023-04-21
+INV02138,LuxuryTravel Corp,Travel,168000,2023-09-13
+INV02139,SwiftMove Logistics,Logistics,35000,2023-07-14
+INV02140,OfficeMax India,Office Supplies,9500,2023-03-21
+INV02141,DeskEssentials,Office Supplies,12000,2023-02-13
+INV02142,FixIt Services,Maintenance,14500,2023-09-23
+INV02143,PremiumTech Solutions,IT Equipment,210000,2023-10-25
+INV02144,SupplyChain Depot,Office Supplies,6500,2024-12-13
+INV02145,DevTools Corp,Software,62500,2023-05-18
+INV02146,LogiTrans Pvt,Logistics,25500,2023-12-15
+INV02147,AdWorld Media,Marketing,59000,2023-04-06
+INV02148,PaperPlus Co,Office Supplies,15000,2023-10-25
+INV02149,SupplyChain Depot,Office Supplies,7500,2023-02-02
+INV02150,DigitalReach Marketing,Marketing,75500,2023-09-29
+INV02151,StationeryWorld,Office Supplies,8500,2024-01-12
+INV02152,TransCargo Ltd,Logistics,27000,2023-05-17
+INV02153,CargoLink India,Logistics,10500,2023-10-06
+INV02154,TechSupplies Co,IT Equipment,24500,2023-12-08
+INV02155,DigitalReach Marketing,Marketing,101000,2023-04-18
+INV02156,PrintHub,Printing,4500,2023-08-08
+INV02157,FixIt Services,Maintenance,5000,2024-07-22
+INV02158,SecureIT Solutions,IT Equipment,36500,2024-10-04
+INV02159,StationeryWorld,Office Supplies,14000,2024-08-28
+INV02160,AquaSupply Corp,Utilities,38000,2024-11-18
+INV02161,ByteForce Tech,IT Equipment,78500,2023-12-29
+INV02162,BrandBoost Agency,Marketing,132500,2024-06-06
+INV02163,DeskEssentials,Office Supplies,48000,2024-10-02
+INV02164,BusinessJet Bookings,Travel,35000,2023-07-17
+INV02165,BuildCare Solutions,Maintenance,22500,2023-06-23
+INV02166,FlyRight Travels,Travel,25000,2024-09-18
+INV02167,DocuCenter,Printing,13500,2023-04-26
+INV02168,StationeryWorld,Office Supplies,33500,2023-09-29
+INV02169,PremiumTech Solutions,IT Equipment,208000,2024-07-19
+INV02170,StationeryWorld,Office Supplies,8500,2024-08-08
+INV02171,CargoLink India,Logistics,12000,2023-04-28
+INV02172,GreenClean Services,Maintenance,21000,2024-08-28
+INV02173,OfficeMax India,Office Supplies,3500,2024-05-31
+INV02174,FlyRight Travels,Travel,26000,2023-09-09
+INV02175,QuickPrint Solutions,Printing,4500,2023-12-16
+INV02176,TripEase Services,Travel,37000,2024-05-28
+INV02177,FacilityPro,Maintenance,11500,2024-07-06
+INV02178,CodeCraft Software,Software,53000,2023-01-19
+INV02179,QuickPrint Solutions,Printing,10500,2023-06-02
+INV02180,SupplyChain Depot,Office Supplies,15000,2024-12-04
+INV02181,FixIt Services,Maintenance,22500,2023-04-03
+INV02182,BusinessJet Bookings,Travel,49000,2024-06-07
+INV02183,DeskEssentials,Office Supplies,11000,2024-11-27
+INV02184,SwiftMove Logistics,Logistics,26000,2023-12-20
+INV02185,StationeryWorld,Office Supplies,10500,2023-09-15
+INV02186,BrandBoost Agency,Marketing,53000,2023-03-15
+INV02187,PrintHub,Printing,4500,2024-01-09
+INV02188,OfficeMax India,Office Supplies,6000,2024-05-17
+INV02189,CreativeEdge Studios,Marketing,524000,2024-02-06
+INV02190,ByteForce Tech,IT Equipment,85000,2024-04-17
+INV02191,FacilityPro,Maintenance,16000,2023-01-13
+INV02192,DeskEssentials,Office Supplies,13000,2024-09-27
+INV02193,Deloitte India,Consulting,154500,2023-12-06
+INV02194,DevTools Corp,Software,126500,2023-02-25
+INV02195,AdWorld Media,Marketing,91000,2023-04-20
+INV02196,BusinessJet Bookings,Travel,11500,2023-03-27
+INV02197,CloudServices Ltd,Software,80000,2024-12-25
+INV02198,StationeryWorld,Office Supplies,26500,2024-04-12
+INV02199,SecureIT Solutions,IT Equipment,40500,2024-07-26
+INV02200,DeskEssentials,Office Supplies,14500,2023-05-02
+INV02201,Deloitte India,Consulting,218500,2024-02-01
+INV02202,GraphicsPro India,Printing,8500,2023-07-16
+INV02203,TransCargo Ltd,Logistics,15000,2023-11-20
+INV02204,BuildCare Solutions,Maintenance,29500,2023-08-28
+INV02205,PaperPlus Co,Office Supplies,7000,2023-02-06
+INV02206,CreativeEdge Studios,Marketing,410000,2023-03-30
+INV02207,FlyRight Travels,Travel,29000,2023-08-03
+INV02208,StrategyFirst Consulting,Consulting,446000,2023-05-12
+INV02209,StationeryWorld,Office Supplies,11500,2024-01-15
+INV02210,OfficeMax India,Office Supplies,9000,2023-12-08
+INV02211,InfraTech Ltd,IT Equipment,60000,2023-02-03
+INV02212,TechSupplies Co,IT Equipment,75000,2024-03-08
+INV02213,SupplyChain Depot,Office Supplies,15500,2023-04-11
+INV02214,DevTools Corp,Software,57500,2023-05-05
+INV02215,PaperPlus Co,Office Supplies,32500,2023-03-31
+INV02216,LogiTrans Pvt,Logistics,50000,2024-10-18
+INV02217,PaperPlus Co,Office Supplies,12500,2023-08-29
+INV02218,CargoLink India,Logistics,173000,2023-02-16
+INV02219,PaperPlus Co,Office Supplies,3000,2023-07-11
+INV02220,OfficeMax India,Office Supplies,3500,2024-05-31
+INV02221,MaintenancePlus,Maintenance,25000,2023-02-08
+INV02222,CreativeEdge Studios,Marketing,48500,2024-11-29
+INV02223,CargoLink India,Logistics,18500,2024-09-09
+INV02224,OfficeMax India,Office Supplies,11000,2023-05-26
+INV02225,DeskEssentials,Office Supplies,6500,2024-03-01
+INV02226,FastFreight Services,Logistics,33000,2024-05-31
+INV02227,SaaSPro India,Software,71500,2023-07-07
+INV02228,SupplyChain Depot,Office Supplies,9500,2024-01-17
+INV02229,SecureIT Solutions,IT Equipment,77000,2023-12-05
+INV02230,CargoLink India,Logistics,21500,2024-05-28
+INV02231,CloudServices Ltd,Software,38000,2023-04-14
+INV02232,GraphicsPro India,Printing,5000,2024-05-29
+INV02233,StationeryWorld,Office Supplies,7000,2023-01-23
+INV02234,TransCargo Ltd,Logistics,21500,2023-06-13
+INV02235,CloudServices Ltd,Software,50000,2023-09-04
+INV02236,BrandBoost Agency,Marketing,116000,2024-10-16
+INV02237,PrintHub,Printing,11500,2024-06-20
+INV02238,FixIt Services,Maintenance,25000,2024-10-17
+INV02239,SupplyChain Depot,Office Supplies,25000,2024-07-01
+INV02240,CargoLink India,Logistics,39500,2023-12-28
+INV02241,DigitalReach Marketing,Marketing,81500,2024-06-24
+INV02242,MaintenancePlus,Maintenance,12500,2024-01-19
+INV02243,FastFreight Services,Logistics,37500,2024-05-23
+INV02244,Deloitte India,Consulting,166000,2024-01-18
+INV02245,StationeryWorld,Office Supplies,11000,2024-12-05
+INV02246,TripEase Services,Travel,40500,2024-10-12
+INV02247,FacilityPro,Maintenance,20000,2023-07-14
+INV02248,MaintenancePlus,Maintenance,31000,2024-02-09
+INV02249,PrintHub,Printing,8000,2024-03-29
+INV02250,DigitalReach Marketing,Marketing,63000,2024-08-05
+INV02251,FastFreight Services,Logistics,37500,2023-11-22
+INV02252,DeskEssentials,Office Supplies,8000,2024-06-14
+INV02253,PrintHub,Printing,9000,2023-03-01
+INV02254,CloudHardware Inc,IT Equipment,45500,2024-12-31
+INV02255,TransCargo Ltd,Logistics,77500,2023-07-14
+INV02256,CorporateTravel India,Travel,40500,2024-06-07
+INV02257,CodeCraft Software,Software,80000,2024-06-17
+INV02258,BusinessJet Bookings,Travel,38500,2024-09-17
+INV02259,ByteForce Tech,IT Equipment,37500,2024-08-09
+INV02260,PrintHub,Printing,6000,2023-01-30
+INV02261,BizAdvisors LLP,Consulting,955000,2023-09-29
+INV02262,SupplyChain Depot,Office Supplies,9500,2023-12-10
+INV02263,LogiTrans Pvt,Logistics,34500,2023-06-09
+INV02264,AdWorld Media,Marketing,86000,2024-10-23
+INV02265,TransCargo Ltd,Logistics,25500,2024-06-07
+INV02266,InfraTech Ltd,IT Equipment,24000,2024-06-14
+INV02267,FixIt Services,Maintenance,13000,2024-12-20
+INV02268,OfficeMax India,Office Supplies,6000,2024-11-06
+INV02269,LicenseHub,Software,65500,2023-02-10
+INV02270,FixIt Services,Maintenance,6000,2023-06-30
+INV02271,GraphicsPro India,Printing,9500,2024-02-02
+INV02272,MaintenancePlus,Maintenance,12000,2024-10-14
+INV02273,AquaSupply Corp,Utilities,23500,2023-10-22
+INV02274,StationeryWorld,Office Supplies,12000,2023-09-01
+INV02275,PaperPlus Co,Office Supplies,11500,2023-12-15
+INV02276,BrandBoost Agency,Marketing,97000,2023-06-23
+INV02277,NetGear Distributors,IT Equipment,34500,2023-05-12
+INV02278,CorporateTravel India,Travel,29000,2023-12-21
+INV02279,CreativeEdge Studios,Marketing,57500,2023-07-27
+INV02280,GraphicsPro India,Printing,7500,2024-02-12
+INV02281,DevTools Corp,Software,107500,2023-11-09
+INV02282,CargoLink India,Logistics,26000,2023-10-30
+INV02283,QuickPrint Solutions,Printing,7000,2023-11-10
+INV02284,SupplyChain Depot,Office Supplies,7500,2023-04-28
+INV02285,LogiTrans Pvt,Logistics,23000,2024-02-19
+INV02286,GraphicsPro India,Printing,4500,2023-09-30
+INV02287,AdWorld Media,Marketing,54000,2024-07-31
+INV02288,LuxuryTravel Corp,Travel,160000,2024-05-31
+INV02289,McKinley Partners,Consulting,147000,2024-09-10
+INV02290,FastFreight Services,Logistics,26500,2024-12-06
+INV02291,CreativeEdge Studios,Marketing,58000,2024-01-16
+INV02292,DocuCenter,Printing,5000,2023-05-12
+INV02293,AdWorld Media,Marketing,73000,2023-12-26
+INV02294,LogiTrans Pvt,Logistics,19000,2024-05-16
+INV02295,LicenseHub,Software,92000,2024-11-05
+INV02296,StationeryWorld,Office Supplies,16500,2023-01-25
+INV02297,AppStream Solutions,Software,77500,2023-02-08
+INV02298,SupplyChain Depot,Office Supplies,21500,2024-11-06
+INV02299,DeskEssentials,Office Supplies,9000,2023-06-23
+INV02300,FastFreight Services,Logistics,14500,2023-07-05
+INV02301,BizAdvisors LLP,Consulting,126000,2023-09-18
+INV02302,SwiftMove Logistics,Logistics,47500,2023-12-27
+INV02303,StrategyFirst Consulting,Consulting,166000,2024-10-04
+INV02304,DeskEssentials,Office Supplies,9500,2024-08-20
+INV02305,ByteForce Tech,IT Equipment,17000,2023-11-10
+INV02306,CorporateTravel India,Travel,41000,2024-10-09
+INV02307,DocuCenter,Printing,12500,2023-09-29
+INV02308,FlyRight Travels,Travel,34500,2023-01-18
+INV02309,FixIt Services,Maintenance,22500,2023-09-22
+INV02310,OfficeMax India,Office Supplies,14000,2023-04-11
+INV02311,FlyRight Travels,Travel,153000,2024-10-07
+INV02312,AquaSupply Corp,Utilities,46500,2023-12-18
+INV02313,PaperPlus Co,Office Supplies,12500,2023-10-20
+INV02314,AppStream Solutions,Software,140000,2024-03-26
+INV02315,FlyRight Travels,Travel,36000,2024-09-19
+INV02316,BrandBoost Agency,Marketing,169500,2023-06-30
+INV02317,PaperPlus Co,Office Supplies,11500,2023-03-17
+INV02318,FacilityPro,Maintenance,20500,2023-11-02
+INV02319,DigitalReach Marketing,Marketing,204000,2023-06-15
+INV02320,LicenseHub,Software,91500,2023-01-06
+INV02321,BuildCare Solutions,Maintenance,20500,2024-05-24
+INV02322,SwiftMove Logistics,Logistics,22000,2023-01-26
+INV02323,BuildCare Solutions,Maintenance,23000,2023-08-17
+INV02324,PremiumTech Solutions,IT Equipment,263000,2024-12-05
+INV02325,MaintenancePlus,Maintenance,7500,2024-10-04
+INV02326,FastFreight Services,Logistics,25000,2024-11-03
+INV02327,BrandBoost Agency,Marketing,76500,2023-04-09
+INV02328,OfficeMax India,Office Supplies,17500,2023-12-05
+INV02329,AquaSupply Corp,Utilities,73000,2024-11-01
+INV02330,LogiTrans Pvt,Logistics,27500,2023-10-12
+INV02331,LuxuryTravel Corp,Travel,152000,2024-07-30
+INV02332,TeleConnect Ltd,Utilities,27000,2024-05-21
+INV02333,PaperPlus Co,Office Supplies,9000,2023-12-29
+INV02334,SwiftMove Logistics,Logistics,39000,2023-11-28
+INV02335,StrategyFirst Consulting,Consulting,261000,2023-11-17
+INV02336,CreativeEdge Studios,Marketing,74000,2024-10-15
+INV02337,SupplyChain Depot,Office Supplies,19000,2023-01-27
+INV02338,PowerGrid Services,Utilities,35000,2024-08-09
+INV02339,FlyRight Travels,Travel,84500,2024-11-05
+INV02340,DevTools Corp,Software,80000,2023-02-02
+INV02341,EliteConsult Partners,Consulting,626000,2023-03-28
+INV02342,MaintenancePlus,Maintenance,22000,2024-05-08
+INV02343,InfraTech Ltd,IT Equipment,49000,2023-01-17
+INV02344,SupplyChain Depot,Office Supplies,15500,2024-03-03
+INV02345,CodeCraft Software,Software,116000,2024-12-20
+INV02346,TeleConnect Ltd,Utilities,32000,2024-04-09
+INV02347,SupplyChain Depot,Office Supplies,11500,2023-05-19
+INV02348,DigitalReach Marketing,Marketing,65500,2024-02-29
+INV02349,PrintHub,Printing,18000,2024-02-12
+INV02350,AppStream Solutions,Software,44500,2024-01-12
+INV02351,SaaSPro India,Software,111500,2023-12-09
+INV02352,DeskEssentials,Office Supplies,34000,2024-07-22
+INV02353,DigitalReach Marketing,Marketing,83000,2023-10-27
+INV02354,SupplyChain Depot,Office Supplies,12000,2024-05-25
+INV02355,SwiftMove Logistics,Logistics,17000,2024-05-02
+INV02356,SwiftMove Logistics,Logistics,44000,2024-12-06
+INV02357,BusinessJet Bookings,Travel,77500,2024-01-03
+INV02358,DeskEssentials,Office Supplies,8500,2023-01-27
+INV02359,OfficeMax India,Office Supplies,16500,2023-05-12
+INV02360,LogiTrans Pvt,Logistics,32500,2023-07-14
+INV02361,TechSupplies Co,IT Equipment,52500,2024-06-18
+INV02362,PwC Advisory,Consulting,202500,2023-06-12
+INV02363,AppStream Solutions,Software,68000,2023-03-17
+INV02364,InfraTech Ltd,IT Equipment,37500,2024-11-19
+INV02365,ByteForce Tech,IT Equipment,35500,2024-06-03
+INV02366,DevTools Corp,Software,71500,2024-01-01
+INV02367,PrintHub,Printing,9500,2023-02-02
+INV02368,DeskEssentials,Office Supplies,16500,2024-04-11
+INV02369,OfficeMax India,Office Supplies,12500,2024-12-13
+INV02370,AdWorld Media,Marketing,202500,2023-09-01
+INV02371,TripEase Services,Travel,30500,2023-06-16
+INV02372,CreativeEdge Studios,Marketing,83000,2023-01-09
+INV02373,LicenseHub,Software,88500,2023-05-08
+INV02374,FixIt Services,Maintenance,36500,2023-11-03
+INV02375,TeleConnect Ltd,Utilities,70000,2023-04-14
+INV02376,BuildCare Solutions,Maintenance,25000,2024-05-29
+INV02377,BusinessJet Bookings,Travel,25000,2023-12-06
+INV02378,QuickPrint Solutions,Printing,19500,2024-07-27
+INV02379,CompuWorld India,IT Equipment,101500,2024-10-03
+INV02380,AdWorld Media,Marketing,51000,2024-01-12
+INV02381,TripEase Services,Travel,259000,2023-08-26
+INV02382,PwC Advisory,Consulting,155000,2023-11-03
+INV02383,BrandBoost Agency,Marketing,44500,2023-05-12
+INV02384,PrintHub,Printing,6000,2023-09-12
+INV02385,NetGear Distributors,IT Equipment,46000,2024-12-10
+INV02386,FastFreight Services,Logistics,35500,2024-12-17
+INV02387,SupplyChain Depot,Office Supplies,7500,2023-01-31
+INV02388,SecureIT Solutions,IT Equipment,60000,2023-11-10
+INV02389,FlyRight Travels,Travel,32000,2023-11-16
+INV02390,SecureIT Solutions,IT Equipment,88000,2023-06-23
+INV02391,BuildCare Solutions,Maintenance,18500,2024-10-16
+INV02392,FlyRight Travels,Travel,44000,2023-10-06
+INV02393,EliteConsult Partners,Consulting,451000,2024-09-12
+INV02394,FixIt Services,Maintenance,29500,2023-02-14
+INV02395,DocuCenter,Printing,6500,2023-06-28
+INV02396,TransCargo Ltd,Logistics,27000,2024-10-25
+INV02397,FacilityPro,Maintenance,16500,2023-05-16
+INV02398,StrategyFirst Consulting,Consulting,160500,2024-11-22
+INV02399,CodeCraft Software,Software,172500,2024-06-19
+INV02400,LogiTrans Pvt,Logistics,49500,2023-05-19
+INV02401,TripEase Services,Travel,32000,2024-07-05
+INV02402,GraphicsPro India,Printing,7500,2024-07-08
+INV02403,DocuCenter,Printing,5000,2023-09-07
+INV02404,FacilityPro,Maintenance,13500,2024-09-22
+INV02405,McKinley Partners,Consulting,135000,2023-06-16
+INV02406,SecureIT Solutions,IT Equipment,40500,2023-05-16
+INV02407,DocuCenter,Printing,16500,2023-04-05
+INV02408,DocuCenter,Printing,19500,2024-04-12
+INV02409,GraphicsPro India,Printing,10500,2024-06-07
+INV02410,SaaSPro India,Software,63500,2023-10-09
+INV02411,SaaSPro India,Software,72000,2023-09-20
+INV02412,SupplyChain Depot,Office Supplies,13500,2023-06-02
+INV02413,CorporateTravel India,Travel,32000,2024-03-15
+INV02414,DevTools Corp,Software,116000,2024-03-15
+INV02415,StrategyFirst Consulting,Consulting,142500,2023-09-29
+INV02416,CorporateTravel India,Travel,24000,2023-03-20
+INV02417,LogiTrans Pvt,Logistics,43500,2023-10-06
+INV02418,BizAdvisors LLP,Consulting,275500,2022-12-30
+INV02419,McKinley Partners,Consulting,96500,2024-05-16
+INV02420,CompuWorld India,IT Equipment,114000,2023-05-03
+INV02421,SaaSPro India,Software,123000,2023-03-02
+INV02422,MaintenancePlus,Maintenance,16000,2023-12-18
+INV02423,LuxuryTravel Corp,Travel,166000,2023-01-26
+INV02424,StationeryWorld,Office Supplies,12500,2023-07-01
+INV02425,SupplyChain Depot,Office Supplies,17000,2023-03-03
+INV02426,BuildCare Solutions,Maintenance,9500,2024-05-20
+INV02427,LogiTrans Pvt,Logistics,19000,2023-07-25
+INV02428,GraphicsPro India,Printing,12000,2023-01-10
+INV02429,PrintHub,Printing,10000,2024-06-28
+INV02430,CloudServices Ltd,Software,69000,2023-02-24
+INV02431,SwiftMove Logistics,Logistics,31500,2023-05-01
+INV02432,SupplyChain Depot,Office Supplies,8500,2024-03-08
+INV02433,CloudServices Ltd,Software,78500,2024-01-19
+INV02434,AquaSupply Corp,Utilities,21000,2024-08-23
+INV02435,SupplyChain Depot,Office Supplies,16000,2023-06-16
+INV02436,InfraTech Ltd,IT Equipment,43500,2023-02-07
+INV02437,FlyRight Travels,Travel,43000,2024-11-08
+INV02438,FlyRight Travels,Travel,72500,2024-09-11
+INV02439,MaintenancePlus,Maintenance,22500,2023-01-17
+INV02440,PrintHub,Printing,22000,2023-09-23
+INV02441,BusinessJet Bookings,Travel,59000,2024-04-05
+INV02442,PaperPlus Co,Office Supplies,9500,2023-01-18
+INV02443,CorporateTravel India,Travel,40500,2023-01-30
+INV02444,DeskEssentials,Office Supplies,16000,2023-02-04
+INV02445,BrandBoost Agency,Marketing,38000,2024-07-30
+INV02446,DeskEssentials,Office Supplies,14000,2024-10-15
+INV02447,CodeCraft Software,Software,116000,2024-12-20
+INV02448,LogiTrans Pvt,Logistics,21500,2024-12-31
+INV02449,CloudServices Ltd,Software,120500,2024-06-03
+INV02450,SwiftMove Logistics,Logistics,70500,2024-06-07
+INV02451,PwC Advisory,Consulting,143500,2023-07-07
+INV02452,LicenseHub,Software,97500,2024-01-26
+INV02453,LogiTrans Pvt,Logistics,29000,2024-10-22
+INV02454,TechSupplies Co,IT Equipment,26000,2024-03-20
+INV02455,GraphicsPro India,Printing,6500,2024-11-22
+INV02456,SupplyChain Depot,Office Supplies,12500,2023-08-08
+INV02457,InfraTech Ltd,IT Equipment,60000,2023-11-27
+INV02458,GraphicsPro India,Printing,7000,2023-07-11
+INV02459,SupplyChain Depot,Office Supplies,5500,2024-09-17
+INV02460,CargoLink India,Logistics,62500,2024-03-15
+INV02461,TripEase Services,Travel,52000,2023-01-27
+INV02462,SupplyChain Depot,Office Supplies,7500,2023-06-30
+INV02463,TripEase Services,Travel,27000,2024-01-17
+INV02464,StationeryWorld,Office Supplies,9000,2023-03-14
+INV02465,FastFreight Services,Logistics,27000,2023-02-05
+INV02466,FixIt Services,Maintenance,19000,2023-03-24
+INV02467,DocuCenter,Printing,7500,2023-07-20
+INV02468,BusinessJet Bookings,Travel,41500,2024-05-17
+INV02469,CloudServices Ltd,Software,70000,2023-10-30
+INV02470,OfficeMax India,Office Supplies,13500,2023-04-28
+INV02471,SaaSPro India,Software,72000,2024-03-15
+INV02472,Deloitte India,Consulting,183000,2023-06-24
+INV02473,McKinley Partners,Consulting,485500,2023-08-15
+INV02474,FastFreight Services,Logistics,22000,2023-11-03
+INV02475,DevTools Corp,Software,63500,2024-06-14
+INV02476,BizAdvisors LLP,Consulting,155500,2023-12-15
+INV02477,DocuCenter,Printing,10000,2024-11-15
+INV02478,SecureIT Solutions,IT Equipment,28000,2024-11-11
+INV02479,DocuCenter,Printing,8000,2023-11-10
+INV02480,BusinessJet Bookings,Travel,24500,2023-12-28
+INV02481,McKinley Partners,Consulting,458500,2024-08-28
+INV02482,NetGear Distributors,IT Equipment,50500,2023-10-27
+INV02483,CompuWorld India,IT Equipment,68500,2024-06-27
+INV02484,TransCargo Ltd,Logistics,71500,2023-08-23
+INV02485,GraphicsPro India,Printing,8000,2023-05-05
+INV02486,DevTools Corp,Software,54000,2023-03-28
+INV02487,TripEase Services,Travel,28000,2024-08-28
+INV02488,GraphicsPro India,Printing,7500,2023-04-05
+INV02489,GreenClean Services,Maintenance,28000,2024-04-30
+INV02490,FacilityPro,Maintenance,24000,2023-02-02
+INV02491,PrintHub,Printing,8000,2023-01-18
+INV02492,OfficeMax India,Office Supplies,9500,2023-08-15
+INV02493,FacilityPro,Maintenance,11000,2023-07-26
+INV02494,TransCargo Ltd,Logistics,46000,2024-07-20
+INV02495,BizAdvisors LLP,Consulting,119500,2024-05-07
+INV02496,PremiumTech Solutions,IT Equipment,226000,2024-07-19
+INV02497,StationeryWorld,Office Supplies,17000,2023-04-26
+INV02498,SupplyChain Depot,Office Supplies,19500,2024-07-29
+INV02499,DeskEssentials,Office Supplies,9500,2024-03-29
+INV02500,AquaSupply Corp,Utilities,48500,2023-09-08
+INV02501,LogiTrans Pvt,Logistics,26000,2024-03-08
+INV02502,LicenseHub,Software,135500,2023-10-04
+INV02503,AdWorld Media,Marketing,94500,2023-08-29
+INV02504,GraphicsPro India,Printing,6500,2023-09-29
+INV02505,CodeCraft Software,Software,97000,2024-05-28
